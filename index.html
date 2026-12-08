@@ -736,7 +736,7 @@ window.lwiReveal = (el, cls) => {
 };
 </script><script>
 // Forms → Google Sheet through Apps Script (google-apps-script/lwi-register.gs)
-const LWI_ENDPOINT = '';
+const LWI_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxTG6oDFOap3APv7gVnlpDe0cF6L51svT4CQaNuRCTcUsRk8YIuMJmB3MRL_Ak46Qqv/exec';
 window.lwiSubmit = async (f, err, ok) => {
   const btn = f.querySelector('button[type=submit]'), label = btn.innerHTML;
   if (!LWI_ENDPOINT) { err.textContent = 'Form chưa được kết nối. Vui lòng email info@thenewleaders.asia.'; return; }
