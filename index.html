@@ -180,9 +180,11 @@
 #l2 .f{display:block;margin-bottom:12px}
 #l2 .f span{display:block;font-size:13px;color:#cfc8c3;margin-bottom:6px}
 #l2 .f span em{font-style:normal;color:var(--coral)}
-#l2 .f input{width:100%;font:inherit;font-size:16px;color:#fff;background:transparent;border:1px solid #4a4340;border-radius:0;padding:10px 12px;transition:border-color .2s,background .2s}
-#l2 .f input:hover{border-color:#7a716c}
-#l2 .f input:focus{outline:none;border-color:var(--coral);background:#1f1a18}
+#l2 .f input,#l2 .f select{width:100%;font:inherit;font-size:16px;color:#fff;background:transparent;border:1px solid #4a4340;border-radius:0;padding:10px 12px;transition:border-color .2s,background .2s}
+#l2 .f select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23cfc8c3' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:36px}
+#l2 .f select option{color:var(--ink)}
+#l2 .f input:hover,#l2 .f select:hover{border-color:#7a716c}
+#l2 .f input:focus,#l2 .f select:focus{outline:none;border-color:var(--coral);background-color:#1f1a18}
 #l2 .f input[aria-invalid=true],#l2 .f select[aria-invalid=true]{border-color:#ff8a6b}
 #l2 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 #l2 .fields{display:flex;flex-direction:column;flex:1}
@@ -798,6 +800,7 @@ window.lwiSubmit = async (f, err, ok) => {
    <label class="f"><span>Họ và tên <em>*</em></span><input name="name" autocomplete="name" required></label>
    <div class="two"><label class="f"><span>Số điện thoại <em>*</em></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label><label class="f"><span>Email doanh nghiệp <em>*</em></span><input name="email" type="email" autocomplete="email" placeholder="ten@congty.com" required></label></div>
    <div class="two"><label class="f"><span>Chức danh <em>*</em></span><input name="title" autocomplete="organization-title" required></label><label class="f"><span>Công ty <em>*</em></span><input name="company" autocomplete="organization" required></label></div>
+   <label class="f"><span>Bạn biết lớp qua đâu? <em>*</em></span><select name="source" required><option value="">Chọn một</option><option>LinkedIn</option><option>Facebook</option><option>Bạn bè, đồng nghiệp giới thiệu</option><option>Google</option><option>Sự kiện của The New Leaders</option><option>Khác</option></select></label>
    <label class="consent"><input type="checkbox" name="consent" required><span>Tôi đồng ý chia sẻ thông tin và hình ảnh cá nhân tại sự kiện với The New Leaders. <em>*</em></span></label>
    <p class="err" id="err" role="alert"></p>
    <button class="btn" type="submit">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>

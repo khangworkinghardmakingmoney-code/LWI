@@ -37,9 +37,7 @@ function doPost(e) {
     if (p.website) return json_({ ok: true });
 
     // Bắt buộc ở cả 2 form
-    const required = ['name', 'phone', 'email', 'title', 'company', 'consent'];
-    // Form cuối trang có thêm ô "Biết lớp qua đâu", cũng bắt buộc
-    if (String(p.form || '').indexOf('cuối trang') !== -1) required.push('source');
+    const required = ['name', 'phone', 'email', 'title', 'company', 'source', 'consent'];
     const missing = required.filter(function (k) { return !String(p[k] || '').trim(); });
     if (missing.length) return json_({ ok: false, error: 'missing_fields', fields: missing });
 
