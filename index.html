@@ -218,6 +218,71 @@
 @media (prefers-reduced-motion:no-preference){#l2 .in{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
 #l2 .on .in{opacity:1;transform:none}}
 #l2 .form{background:radial-gradient(60% 70% at 78% 30%,rgba(255,79,33,.30),transparent 60%),radial-gradient(40% 50% at 8% 100%,rgba(255,79,33,.12),transparent 70%),var(--ink)}
+#l6{--ink:#141110;--mute:#5f5853;--line:#e6e0db;--coral:#FF4F21;--coral-ink:#c73a12;--warm:#fff4ef;--pad:clamp(20px,5.6vw,80px);--ease:cubic-bezier(.2,.7,.2,1)}
+#l6 *{box-sizing:border-box}
+#l6,#l6{margin:0}
+#l6{font:400 17px/1.55 "Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+#l6 .s6{min-height:100svh;background:var(--warm);padding:clamp(48px,6.4vh,64px) var(--pad) clamp(36px,4.8vh,48px);display:flex;flex-direction:column}
+#l6 .top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+#l6 .eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:600;color:var(--coral-ink)}
+#l6 .eyebrow i{width:24px;height:2px;background:var(--coral)}
+#l6 h2{font:500 clamp(34px,3.3vw,50px)/1.06 "Be Vietnam Pro",sans-serif;letter-spacing:-.03em;margin:0;max-width:22ch;text-wrap:balance}
+#l6 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin:clamp(28px,3.8vh,40px) 0 clamp(28px,3.8vh,40px)}
+#l6 .stat{border-left:3px solid var(--coral);padding:2px 0 2px 20px}
+#l6 .stat b{display:block;font:500 clamp(44px,4.2vw,64px)/.95 "Be Vietnam Pro",sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#l6 .stat b em{font-style:normal;color:var(--coral)}
+#l6 .stat span{display:block;color:var(--mute);font-size:15px;margin-top:10px}
+#l6 .nav{display:flex;gap:10px}
+#l6 .arw{width:48px;height:48px;border:1px solid var(--ink);background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s,transform .15s}
+#l6 .arw:hover{background:var(--ink);color:#fff}
+#l6 .arw:active{transform:scale(.94)}
+#l6 .arw:disabled{opacity:.35;cursor:default;background:#fff;color:var(--ink)}
+#l6 .arw:focus-visible,#l6 .quotes:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+#l6 .arw svg{width:18px;height:18px}
+#l6 .quotes{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px) / 3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:4px 0 18px;margin:-4px 0 -18px}
+#l6 .quotes::-webkit-scrollbar{display:none}
+#l6 .q{position:relative;scroll-snap-align:start;margin:0;background:#fff;border-top:2px solid var(--ink);padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:22px;transition:background .35s,color .35s,border-color .35s,transform .3s var(--ease),box-shadow .3s}
+#l6 .q::before{content:"“";position:absolute;right:20px;top:22px;font:700 110px/.7 Georgia,"Times New Roman",serif;color:var(--coral);opacity:.2;pointer-events:none;transition:opacity .35s}
+#l6 .q:hover,#l6 .q:focus-within{background:var(--ink);color:#fff;border-top-color:var(--coral);transform:translateY(-2px);box-shadow:0 18px 40px -18px rgb(20 17 16 / .6)}
+#l6 .q:hover::before,#l6 .q:focus-within::before{opacity:.95}
+#l6 .q blockquote{margin:0;padding-right:44px;font-size:16.5px;line-height:1.5}
+#l6 .q figcaption{display:flex;gap:12px;align-items:center;font-size:14px;color:var(--mute);line-height:1.35;padding:4px 0 4px 4px;transition:color .35s}
+#l6 .q figcaption img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 3px var(--coral)}
+#l6 .q figcaption b{color:var(--ink);font-weight:600;transition:color .35s}
+#l6 .q:hover figcaption,#l6 .q:focus-within figcaption{color:#b9b4b0}
+#l6 .q:hover figcaption b,#l6 .q:focus-within figcaption b{color:#fff}
+#l6 .logos{margin-top:auto;padding-top:clamp(24px,3.4vh,36px);display:flex;align-items:center;gap:32px}
+#l6 .logos>p{margin:0;flex:none;font-size:14px;font-weight:600}
+#l6 .logos>p b{color:var(--coral-ink)}
+#l6 .track{overflow:hidden;flex:1;background:#fff;border:1px solid #ffd9cb;padding:14px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+#l6 .row{display:flex;width:max-content;animation:mq-l6 40s linear infinite}
+#l6 .track:hover .row{animation-play-state:paused}
+#l6 .set{display:flex;align-items:center;gap:56px;padding-right:56px}
+#l6 .set img{height:28px;width:auto;filter:grayscale(1);opacity:.7;transition:filter .3s,opacity .3s}
+#l6 .set img:hover{filter:none;opacity:1}
+@keyframes mq-l6{to{transform:translateX(-50%)}}
+@media (max-width:1023px){#l6 .quotes{grid-auto-columns:calc((100% - 20px) / 2)}
+#l6 .stats{gap:24px}}
+@media (max-width:639px){#l6 .top{grid-template-columns:1fr}
+#l6 .nav{display:none}
+#l6 .stats{grid-template-columns:1fr 1fr;gap:18px}
+#l6 .stat{padding-left:14px}
+#l6 .stat:last-child{grid-column:1/-1}
+#l6 .stat b{font-size:40px}
+#l6 .quotes{grid-auto-columns:86%;gap:12px}
+#l6 .q{padding:20px}
+#l6 .logos{flex-direction:column;align-items:stretch;gap:12px}
+#l6 .set img{height:22px}
+#l6 .set{gap:36px;padding-right:36px}}
+@media (prefers-reduced-motion:no-preference){#l6 .in{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
+#l6 .on .in{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#l6 .q{transition:none}
+#l6 .q:hover{transform:none}
+#l6 .row{animation:none}
+#l6 .set[aria-hidden]{display:none}
+#l6 .set{flex-wrap:wrap}
+#l6 .quotes{scroll-behavior:auto}}
+#l6 .q:hover,#l6 .q:focus-within{background:radial-gradient(60% 70% at 78% 30%,rgba(255,79,33,.30),transparent 60%),radial-gradient(40% 50% at 8% 100%,rgba(255,79,33,.12),transparent 70%),var(--ink)}
 #l3{--ink:#141110;--mute:#5f5853;--line:#e6e0db;--coral:#FF4F21;--coral-ink:#c73a12;--pad:clamp(20px,5.6vw,80px);--ease:cubic-bezier(.2,.7,.2,1)}
 #l3 *{box-sizing:border-box}
 #l3,#l3{margin:0}
@@ -430,71 +495,6 @@
 #l5 .portrait{clip-path:inset(0 0 100% 0);transition:clip-path 1s cubic-bezier(.7,0,.2,1) .1s}
 #l5 .on .portrait{clip-path:inset(0)}}
 #l5 .portrait figcaption{background:radial-gradient(60% 70% at 78% 30%,rgba(255,79,33,.30),transparent 60%),radial-gradient(40% 50% at 8% 100%,rgba(255,79,33,.12),transparent 70%),var(--ink)}
-#l6{--ink:#141110;--mute:#5f5853;--line:#e6e0db;--coral:#FF4F21;--coral-ink:#c73a12;--warm:#fff4ef;--pad:clamp(20px,5.6vw,80px);--ease:cubic-bezier(.2,.7,.2,1)}
-#l6 *{box-sizing:border-box}
-#l6,#l6{margin:0}
-#l6{font:400 17px/1.55 "Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
-#l6 .s6{min-height:100svh;background:var(--warm);padding:clamp(48px,6.4vh,64px) var(--pad) clamp(36px,4.8vh,48px);display:flex;flex-direction:column}
-#l6 .top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
-#l6 .eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:600;color:var(--coral-ink)}
-#l6 .eyebrow i{width:24px;height:2px;background:var(--coral)}
-#l6 h2{font:500 clamp(34px,3.3vw,50px)/1.06 "Be Vietnam Pro",sans-serif;letter-spacing:-.03em;margin:0;max-width:22ch;text-wrap:balance}
-#l6 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin:clamp(28px,3.8vh,40px) 0 clamp(28px,3.8vh,40px)}
-#l6 .stat{border-left:3px solid var(--coral);padding:2px 0 2px 20px}
-#l6 .stat b{display:block;font:500 clamp(44px,4.2vw,64px)/.95 "Be Vietnam Pro",sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-#l6 .stat b em{font-style:normal;color:var(--coral)}
-#l6 .stat span{display:block;color:var(--mute);font-size:15px;margin-top:10px}
-#l6 .nav{display:flex;gap:10px}
-#l6 .arw{width:48px;height:48px;border:1px solid var(--ink);background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s,transform .15s}
-#l6 .arw:hover{background:var(--ink);color:#fff}
-#l6 .arw:active{transform:scale(.94)}
-#l6 .arw:disabled{opacity:.35;cursor:default;background:#fff;color:var(--ink)}
-#l6 .arw:focus-visible,#l6 .quotes:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
-#l6 .arw svg{width:18px;height:18px}
-#l6 .quotes{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px) / 3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:4px 0 18px;margin:-4px 0 -18px}
-#l6 .quotes::-webkit-scrollbar{display:none}
-#l6 .q{position:relative;scroll-snap-align:start;margin:0;background:#fff;border-top:2px solid var(--ink);padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:22px;transition:background .35s,color .35s,border-color .35s,transform .3s var(--ease),box-shadow .3s}
-#l6 .q::before{content:"“";position:absolute;right:20px;top:22px;font:700 110px/.7 Georgia,"Times New Roman",serif;color:var(--coral);opacity:.2;pointer-events:none;transition:opacity .35s}
-#l6 .q:hover,#l6 .q:focus-within{background:var(--ink);color:#fff;border-top-color:var(--coral);transform:translateY(-2px);box-shadow:0 18px 40px -18px rgb(20 17 16 / .6)}
-#l6 .q:hover::before,#l6 .q:focus-within::before{opacity:.95}
-#l6 .q blockquote{margin:0;padding-right:44px;font-size:16.5px;line-height:1.5}
-#l6 .q figcaption{display:flex;gap:12px;align-items:center;font-size:14px;color:var(--mute);line-height:1.35;padding:4px 0 4px 4px;transition:color .35s}
-#l6 .q figcaption img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 3px var(--coral)}
-#l6 .q figcaption b{color:var(--ink);font-weight:600;transition:color .35s}
-#l6 .q:hover figcaption,#l6 .q:focus-within figcaption{color:#b9b4b0}
-#l6 .q:hover figcaption b,#l6 .q:focus-within figcaption b{color:#fff}
-#l6 .logos{margin-top:auto;padding-top:clamp(24px,3.4vh,36px);display:flex;align-items:center;gap:32px}
-#l6 .logos>p{margin:0;flex:none;font-size:14px;font-weight:600}
-#l6 .logos>p b{color:var(--coral-ink)}
-#l6 .track{overflow:hidden;flex:1;background:#fff;border:1px solid #ffd9cb;padding:14px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-#l6 .row{display:flex;width:max-content;animation:mq-l6 40s linear infinite}
-#l6 .track:hover .row{animation-play-state:paused}
-#l6 .set{display:flex;align-items:center;gap:56px;padding-right:56px}
-#l6 .set img{height:28px;width:auto;filter:grayscale(1);opacity:.7;transition:filter .3s,opacity .3s}
-#l6 .set img:hover{filter:none;opacity:1}
-@keyframes mq-l6{to{transform:translateX(-50%)}}
-@media (max-width:1023px){#l6 .quotes{grid-auto-columns:calc((100% - 20px) / 2)}
-#l6 .stats{gap:24px}}
-@media (max-width:639px){#l6 .top{grid-template-columns:1fr}
-#l6 .nav{display:none}
-#l6 .stats{grid-template-columns:1fr 1fr;gap:18px}
-#l6 .stat{padding-left:14px}
-#l6 .stat:last-child{grid-column:1/-1}
-#l6 .stat b{font-size:40px}
-#l6 .quotes{grid-auto-columns:86%;gap:12px}
-#l6 .q{padding:20px}
-#l6 .logos{flex-direction:column;align-items:stretch;gap:12px}
-#l6 .set img{height:22px}
-#l6 .set{gap:36px;padding-right:36px}}
-@media (prefers-reduced-motion:no-preference){#l6 .in{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
-#l6 .on .in{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){#l6 .q{transition:none}
-#l6 .q:hover{transform:none}
-#l6 .row{animation:none}
-#l6 .set[aria-hidden]{display:none}
-#l6 .set{flex-wrap:wrap}
-#l6 .quotes{scroll-behavior:auto}}
-#l6 .q:hover,#l6 .q:focus-within{background:radial-gradient(60% 70% at 78% 30%,rgba(255,79,33,.30),transparent 60%),radial-gradient(40% 50% at 8% 100%,rgba(255,79,33,.12),transparent 70%),var(--ink)}
 #l9{--ink:#141110;--mute:#5f5853;--line:#e6e0db;--coral:#FF4F21;--coral-ink:#c73a12;--warm:#fff4ef;--pad:clamp(20px,5.6vw,80px);--ease:cubic-bezier(.2,.7,.2,1)}
 #l9 *{box-sizing:border-box}
 #l9,#l9{margin:0}
@@ -761,7 +761,7 @@ window.lwiSubmit = async (f, err, ok) => {
 <div id="l1" class="lwi-sec"><a class="skip" href="#main">Bỏ qua menu</a>
 <section class="hero" id="main" aria-labelledby="h1">
 <header class="bar"><a href="https://thenewleaders.asia/vi/" aria-label="The New Leaders"><img src="img/tnl-white.svg" alt="The New Leaders" width="164" height="78"></a>
-<nav aria-label="Trang khoá học"><a href="#noi-dung">Nội dung 2 ngày</a><a href="#giang-vien">Giảng viên</a><a href="#loi-ke">Lời kể học viên</a><a href="#giu-cho">Thông tin lớp</a></nav>
+<nav aria-label="Trang khoá học"><a href="#loi-ke">Lời kể học viên</a><a href="#noi-dung">Nội dung 2 ngày</a><a href="#giang-vien">Giảng viên</a><a href="#giu-cho">Thông tin lớp</a></nav>
 <a class="btn btn--s" href="#giu-cho">Đăng ký giữ chỗ</a></header>
 <div class="grid">
  <div class="copy">
@@ -825,8 +825,29 @@ window.lwiSubmit = async (f, err, ok) => {
   });
 })();
 </script></div>
+<div id="l6" class="lwi-sec"><section class="s6" id="loi-ke" aria-labelledby="h-s6">
+<div class="top"><div><p class="eyebrow in">Lời kể học viên</p><h2 id="h-s6" class="in" style="--i:1">Lãnh đạo đã học cùng The New Leaders nói gì</h2></div>
+<div class="nav in" style="--i:2"><button class="arw" type="button" data-dir="-1" aria-label="Lời kể trước"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arw" type="button" data-dir="1" aria-label="Lời kể tiếp theo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+<div class="stats in" style="--i:2"><div class="stat"><b>100<em>+</em></b><span>doanh nghiệp đã đồng hành</span></div><div class="stat"><b>2.000<em>+</em></b><span>quản lý đã học cùng The New Leaders</span></div><div class="stat"><b>4,9<em>/5</em></b><span>điểm trung bình các kỳ đào tạo</span></div></div>
+<div class="quotes in" style="--i:3" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Lời kể của học viên"><figure class="q" aria-roledescription="slide"><blockquote>“Điều tạo nên sự khác biệt giữa Quản lý và Nhà lãnh đạo thành công không phải là năng lực chuyên môn của họ mà là khả năng kết nối với mọi người. Hiển nhiên là các CEO thường có tư duy chiến lược và kỹ năng tài chính rất tốt. Nhưng chính kỹ năng EQ sắc bén của họ mới là yếu tố thúc đẩy đội ngũ của họ.”</blockquote><figcaption><img src="img/av/peter.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Peter Mayer</b><br>Cựu CEO Sofitel Legend Metropole Hanoi, MBA Harvard</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Trí tuệ cảm xúc (EQ) đóng vai trò then chốt đối với thành công của doanh nghiệp ngày nay, bất kể quy mô. Workshop của The New Leaders đã thúc đẩy EQ và kỹ năng lãnh đạo trong số các nhà quản lý và lãnh đạo, thúc đẩy khả năng lãnh đạo mạnh mẽ và cạnh tranh trong tổ chức của chúng tôi.”</blockquote><figcaption><img src="img/av/hoai.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Phạm Thị Hoài</b><br>HR Director, T.A Việt Nam</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Ngân đã thực sự giúp tôi trở thành một nhà lãnh đạo tốt hơn. Cô ấy biết lắng nghe và dựa trên kiến thức cũng như kinh nghiệm phong phú của bản thân để đưa ra những lời khuyên sâu sắc và thiết thực. Ngân đã giúp tôi có được góc nhìn mới và tiếp tục thăng tiến trong sự nghiệp.”</blockquote><figcaption><img src="img/av/barry.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Barry Weisblatt</b><br>Giám đốc Nghiên cứu, VNDIRECT</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Các nhà lãnh đạo được hưởng lợi rất nhiều từ việc hiểu biết về quản lý cảm xúc, vì việc làm chủ cảm xúc của chính mình và lắng nghe hiệu quả có thể giúp hành trình cuộc sống trở nên dễ dàng hơn đáng kể.”</blockquote><figcaption><img src="img/av-dung-nguyen.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Nguyễn Đức Dũng</b><br>Giám đốc Kinh doanh, Boehringer Ingelheim Việt Nam</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Khóa học của The New Leaders mang lại giá trị to lớn vì các nhà lãnh đạo ở vị trí cao hơn phải đối mặt với những yêu cầu ngày càng tăng về kỹ năng trí tuệ cảm xúc. Nhận thức rõ điều này là yếu tố thiết yếu để đạt được hiệu suất tối ưu.”</blockquote><figcaption><img src="img/av-hoang-dung.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Hoàng Việt Dũng</b><br>Giám đốc, Grant Thornton Việt Nam</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Khoá học của The New Leaders giúp tôi tìm ra giá trị cốt lõi của mình và có thêm nhiều mối quan hệ ý nghĩa. Chính phương pháp huấn luyện đi vào bản chất cá nhân đã giúp tôi rất nhiều trong việc xây dựng thương hiệu cá nhân và trở nên hiệu quả hơn trong vai trò một người lãnh đạo.”</blockquote><figcaption><img src="img/av/quang.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Hồ Minh Quang</b><br>Vice President, Pudong Prime International</span></figcaption></figure></div>
+<div class="logos in" style="--i:4"><p>Cùng <b>100+</b> doanh nghiệp</p><div class="track"><div class="row"><div class="set"><img src="img/logos/vietcombank.png" alt="Vietcombank" loading="lazy"><img src="img/logos/vietinbank.png" alt="VietinBank" loading="lazy"><img src="img/logos/techcombank.png" alt="Techcombank" loading="lazy"><img src="img/logos/sanofi.png" alt="Sanofi" loading="lazy"><img src="img/logos/heineken.png" alt="Heineken" loading="lazy"><img src="img/logos/boehringer.png" alt="Boehringer Ingelheim" loading="lazy"><img src="img/logos/mufg.png" alt="MUFG" loading="lazy"><img src="img/logos/deheus.png" alt="De Heus" loading="lazy"><img src="img/logos/marriott.png" alt="Marriott" loading="lazy"><img src="img/logos/rmit.png" alt="RMIT" loading="lazy"></div><div class="set" aria-hidden="true"><img src="img/logos/vietcombank.png" alt="" loading="lazy"><img src="img/logos/vietinbank.png" alt="" loading="lazy"><img src="img/logos/techcombank.png" alt="" loading="lazy"><img src="img/logos/sanofi.png" alt="" loading="lazy"><img src="img/logos/heineken.png" alt="" loading="lazy"><img src="img/logos/boehringer.png" alt="" loading="lazy"><img src="img/logos/mufg.png" alt="" loading="lazy"><img src="img/logos/deheus.png" alt="" loading="lazy"><img src="img/logos/marriott.png" alt="" loading="lazy"><img src="img/logos/rmit.png" alt="" loading="lazy"></div></div></div></div>
+</section>
+<script>
+(() => {
+  const sec = document.getElementById('l6').querySelector('.s6');
+  window.lwiReveal(sec, 'on');
+  const list = sec.querySelector('.quotes'), cards = [...list.children], [prev, next] = sec.querySelectorAll('.arw');
+  const step = () => cards[1].offsetLeft - cards[0].offsetLeft;
+  const per = () => Math.max(1, Math.round(list.clientWidth / step()));
+  const update = () => { prev.disabled = list.scrollLeft < 4; next.disabled = list.scrollLeft + list.clientWidth > list.scrollWidth - 4; };
+  sec.querySelectorAll('.arw').forEach(b => b.addEventListener('click', () => list.scrollBy({ left: Number(b.dataset.dir) * step() * per() })));
+  list.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { next.click(); e.preventDefault(); } if (e.key === 'ArrowLeft') { prev.click(); e.preventDefault(); } });
+  list.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+  addEventListener('resize', update); update();
+})();
+</script></div>
 <div id="l3" class="lwi-sec"><section class="s3" id="sau-2-ngay" aria-labelledby="h-s3">
-<div class="top"><div><p class="eyebrow in">Sau 2 ngày</p><h2 id="h-s3" class="in" style="--i:1">Bạn đang gặp tình huống nào?</h2>
+<div class="top"><div><p class="eyebrow in">Thay đổi nhỏ, tác động lớn</p><h2 id="h-s3" class="in" style="--i:1">Bạn đang gặp tình huống nào?</h2>
 <p class="sub in" style="--i:2">Chương trình Leading with Impact được thiết kế nhằm giải quyết các tình huống thực tế mà cấp lãnh đạo gặp hàng ngày.</p></div>
 <a class="btn in" style="--i:3" href="#giu-cho">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 <div class="grid"><div class="in" style="--i:3"><span class="lab">Hôm nay</span><ul class="list" role="tablist" aria-label="Tình huống hôm nay"><li><button class="tab" role="tab" type="button" id="t0" aria-controls="p0" aria-selected="true" tabindex="0" style="--a:#E8461A;--at:#FFE2D6"><i>01</i><b>Phản ứng mất bình tĩnh khi đặt dưới áp lực.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li><li><button class="tab" role="tab" type="button" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1" style="--a:#2F57D9;--at:#DCE5FB"><i>02</i><b>Họp xong ai cũng gật đầu, không ai nói thật.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li><li><button class="tab" role="tab" type="button" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" style="--a:#12805C;--at:#D5EFE4"><i>03</i><b>Né tránh cuộc trò chuyện khó khăn biến tranh luận thành tranh cãi.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li><li><button class="tab" role="tab" type="button" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" style="--a:#A86B00;--at:#F6E6C4"><i>04</i><b>Góp ý chung chung khiến người nghe trở nên phòng thủ.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li><li><button class="tab" role="tab" type="button" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1" style="--a:#C93A72;--at:#F8DCE7"><i>05</i><b>Nói xong rồi thôi, tuần sau lại như cũ.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li></ul></div>
@@ -856,13 +877,13 @@ window.lwiSubmit = async (f, err, ok) => {
 })();
 </script></div>
 <div id="l4" class="lwi-sec"><section class="s4" id="noi-dung" aria-labelledby="h-s4"><div class="wrap">
-<div class="top"><div><p class="eyebrow in">Nội dung 2 ngày</p><h2 id="h-s4" class="in" style="--i:1">Hai ngày học, mười chủ đề, một cách học khác</h2></div>
+<div class="top"><div><p class="eyebrow in">Nội dung đào tạo</p><h2 id="h-s4" class="in" style="--i:1">Hai ngày học, mười chủ đề, một cách học khác</h2></div>
 <div class="cta in" style="--i:2"><button type="button" class="icf" data-cert aria-haspopup="dialog"><img src="img/icf-cce.png" alt="" width="56" height="55"><span><strong>ICF công nhận · 13 giờ CCE</strong><em>Xem chứng nhận mẫu</em></span></button><a class="btn" href="#giu-cho">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
 <div class="days">
  <div class="day in" style="--i:2"><header><small>Ngày 1 · Thứ Bảy 19/12</small><h3>Module 1 · Communicate with Emotional Intelligence</h3></header><ul class="acc"><li><button type="button" aria-expanded="false" aria-controls="d1-0" id="b1-0"><span class="n">01</span><span class="t">Regulate Your Response Under Pressure</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-0" role="region" aria-labelledby="b1-0"><div><p>Tìm hiểu những yếu tố kích hoạt cảm xúc và chi phối phản ứng. Học cách dừng lại để chọn cách phản hồi tốt hơn dưới áp lực.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d1-1" id="b1-1"><span class="n">02</span><span class="t">Understand the Neuroscience Behind Difficult Conversations</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-1" role="region" aria-labelledby="b1-1"><div><p>Cảm giác bị đe doạ ảnh hưởng đến sự chú ý, cách hiểu và hành vi; nhận ra lúc cuộc trò chuyện bắt đầu căng.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d1-2" id="b1-2"><span class="n">03</span><span class="t">Navigate Resistance &amp; Defensiveness</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-2" role="region" aria-labelledby="b1-2"><div><p>Đáp lại khi người khác phản đối, rút lui hay phòng thủ, mà cuộc trò chuyện vẫn mang tính xây dựng.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d1-3" id="b1-3"><span class="n">04</span><span class="t">Listen Beyond the Words</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-3" role="region" aria-labelledby="b1-3"><div><p>Nhận ra mối lo, cảm xúc và giả định sau lời nói, bằng câu hỏi có chủ đích và lắng nghe chủ động.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d1-4" id="b1-4"><span class="n">05</span><span class="t">Communicate with Empathy &amp; Clarity</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-4" role="region" aria-labelledby="b1-4"><div><p>Ghi nhận góc nhìn của người khác mà vẫn rõ ràng, giữ ranh giới và trách nhiệm.</p></div></div></li></ul></div>
  <div class="day in" style="--i:3"><header><small>Ngày 2 · Chủ Nhật 20/12</small><h3>Module 2 · Lead Through Feedback &amp; Accountability</h3></header><ul class="acc"><li><button type="button" aria-expanded="false" aria-controls="d2-0" id="b2-0"><span class="n">06</span><span class="t">Understand the Impact of Feedback &amp; Right Mindset</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-0" role="region" aria-labelledby="b2-0"><div><p>Cách góp ý ảnh hưởng đến tự tin, động lực và hiệu suất; vì sao có cuộc trò chuyện tạo học hỏi, có cuộc tạo phản kháng.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d2-1" id="b2-1"><span class="n">07</span><span class="t">Deliver Clear, Behaviour-Based Feedback</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-1" role="region" aria-labelledby="b2-1"><div><p>Chuyển từ nhận xét chung chung sang quan sát cụ thể về hành vi và tác động.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d2-2" id="b2-2"><span class="n">08</span><span class="t">Address Performance Gaps Directly</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-2" role="region" aria-labelledby="b2-2"><div><p>Nêu lỗi, hiệu suất thấp hay hành vi khó mà không né tránh, cũng không làm căng thêm.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d2-3" id="b2-3"><span class="n">09</span><span class="t">Navigate Difficult Feedback Conversations</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-3" role="region" aria-labelledby="b2-3"><div><p>Giữ rõ ràng và xây dựng khi người nghe bất đồng, phòng thủ hoặc khó chấp nhận.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d2-4" id="b2-4"><span class="n">10</span><span class="t">Turn Feedback Into Ownership</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-4" role="region" aria-labelledby="b2-4"><div><p>Dùng câu hỏi và cách coaching để người nghe hiểu tác động, tìm giải pháp và nhận trách nhiệm.</p></div></div></li></ul></div>
 </div></div>
-<div class="band in" style="--i:4"><p>Cách The New Leaders dạy khác ở đâu</p><div class="six"><div><span class="big">80%</span><b>Thực tế, tương tác cao</b><span>80% thời lượng là thực hành, thảo luận nhóm và phản hồi trực tiếp.</span></div><div><b>Chạm cảm xúc, sáng tạo</b><span>Nhiều phương pháp chạm tới cảm xúc để thông điệp thật sự đọng lại.</span></div><div><b>Nền tảng khoa học</b><span>Khoa học thần kinh và mô hình lãnh đạo từ Harvard, Cornell, Oxford.</span></div><div><b>Ứng dụng được ngay</b><span>Dùng được ngay trong công việc và cả cuộc sống hằng ngày.</span></div><div><b>Tư duy bền vững</b><span>Đi vào gốc rễ thay vì giải pháp tình thế, để thay đổi ở lại lâu dài.</span></div><div><b>Truyền cảm hứng</b><span>Khơi động lực trở thành phiên bản tốt nhất và người lãnh đạo ảnh hưởng tích cực.</span></div></div></div>
+<div class="band in" style="--i:4"><p>Trải nghiệm đào tạo độc đáo</p><div class="six"><div><span class="big">80%</span><b>Thực tế, tương tác cao</b><span>80% thời lượng là thực hành, thảo luận nhóm và phản hồi trực tiếp.</span></div><div><b>Chạm cảm xúc, sáng tạo</b><span>Nhiều phương pháp chạm tới cảm xúc để thông điệp thật sự đọng lại.</span></div><div><b>Nền tảng khoa học</b><span>Khoa học thần kinh và mô hình lãnh đạo từ Harvard, Cornell, Oxford.</span></div><div><b>Ứng dụng được ngay</b><span>Dùng được ngay trong công việc và cả cuộc sống hằng ngày.</span></div><div><b>Tư duy bền vững</b><span>Đi vào gốc rễ thay vì giải pháp tình thế, để thay đổi ở lại lâu dài.</span></div><div><b>Truyền cảm hứng</b><span>Khơi động lực trở thành phiên bản tốt nhất và người lãnh đạo ảnh hưởng tích cực.</span></div></div></div>
 <dialog class="certd" aria-labelledby="certd-h-n"><div class="certd__in"><div class="certd__hd"><div><img src="img/icf-cce.png" alt="" width="64" height="63"><div><small>Accredited by ICF</small><h3 id="certd-h-n">Chứng nhận ICF của lớp Leading with Impact</h3></div></div><button type="button" class="certd__x" aria-label="Đóng"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div><div class="certd__grid"><article class="certd__c"><header><b>ICF công nhận The New Leaders</b><span>Continuing Coach Education (CCE) · 13 giờ · hiệu lực đến 31/08/2027</span></header><a class="pv" href="cert/tnl-chung-nhan-mau.pdf" target="_blank" rel="noopener"><img src="cert/tnl-chung-nhan-mau.jpg" alt="Chứng nhận ICF Coaching Education công nhận The New Leaders là đơn vị đào tạo CCE, 13 giờ" loading="lazy"></a><a class="pdf" href="cert/tnl-chung-nhan-mau.pdf" target="_blank" rel="noopener">Mở bản PDF ↗</a></article><article class="certd__c"><header><b>Chứng nhận mẫu học viên nhận sau lớp</b><span>8 giờ Core Competencies · 5 giờ Resource Development</span></header><a class="pv" href="cert/icf-cce-mau.pdf" target="_blank" rel="noopener"><img src="cert/icf-cce-mau.jpg" alt="Chứng nhận hoàn thành mẫu, ghi tên học viên, tên lớp và số giờ CCE, có chữ ký chị Trần Thanh Ngân" loading="lazy"></a><a class="pdf" href="cert/icf-cce-mau.pdf" target="_blank" rel="noopener">Mở bản PDF ↗</a></article></div></div></dialog></section>
 <script>
 (() => {
@@ -896,27 +917,6 @@ window.lwiSubmit = async (f, err, ok) => {
 </section>
 <script>
 (() => { const sec = document.getElementById('l5').querySelector('.s5'); window.lwiReveal(sec, 'on'); })();
-</script></div>
-<div id="l6" class="lwi-sec"><section class="s6" id="loi-ke" aria-labelledby="h-s6">
-<div class="top"><div><p class="eyebrow in">Lời kể học viên</p><h2 id="h-s6" class="in" style="--i:1">Lãnh đạo đã học cùng The New Leaders nói gì</h2></div>
-<div class="nav in" style="--i:2"><button class="arw" type="button" data-dir="-1" aria-label="Lời kể trước"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arw" type="button" data-dir="1" aria-label="Lời kể tiếp theo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
-<div class="stats in" style="--i:2"><div class="stat"><b>100<em>+</em></b><span>doanh nghiệp đã đồng hành</span></div><div class="stat"><b>2.000<em>+</em></b><span>quản lý đã học cùng The New Leaders</span></div><div class="stat"><b>4,9<em>/5</em></b><span>điểm trung bình các kỳ đào tạo</span></div></div>
-<div class="quotes in" style="--i:3" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Lời kể của học viên"><figure class="q" aria-roledescription="slide"><blockquote>“Điều tạo nên sự khác biệt giữa Quản lý và Nhà lãnh đạo thành công không phải là năng lực chuyên môn của họ mà là khả năng kết nối với mọi người. Hiển nhiên là các CEO thường có tư duy chiến lược và kỹ năng tài chính rất tốt. Nhưng chính kỹ năng EQ sắc bén của họ mới là yếu tố thúc đẩy đội ngũ của họ.”</blockquote><figcaption><img src="img/av/peter.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Peter Mayer</b><br>Cựu CEO Sofitel Legend Metropole Hanoi, MBA Harvard</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Trí tuệ cảm xúc (EQ) đóng vai trò then chốt đối với thành công của doanh nghiệp ngày nay, bất kể quy mô. Workshop của The New Leaders đã thúc đẩy EQ và kỹ năng lãnh đạo trong số các nhà quản lý và lãnh đạo, thúc đẩy khả năng lãnh đạo mạnh mẽ và cạnh tranh trong tổ chức của chúng tôi.”</blockquote><figcaption><img src="img/av/hoai.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Phạm Thị Hoài</b><br>HR Director, T.A Việt Nam</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Ngân đã thực sự giúp tôi trở thành một nhà lãnh đạo tốt hơn. Cô ấy biết lắng nghe và dựa trên kiến thức cũng như kinh nghiệm phong phú của bản thân để đưa ra những lời khuyên sâu sắc và thiết thực. Ngân đã giúp tôi có được góc nhìn mới và tiếp tục thăng tiến trong sự nghiệp.”</blockquote><figcaption><img src="img/av/barry.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Barry Weisblatt</b><br>Giám đốc Nghiên cứu, VNDIRECT</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Các nhà lãnh đạo được hưởng lợi rất nhiều từ việc hiểu biết về quản lý cảm xúc, vì việc làm chủ cảm xúc của chính mình và lắng nghe hiệu quả có thể giúp hành trình cuộc sống trở nên dễ dàng hơn đáng kể.”</blockquote><figcaption><img src="img/av-dung-nguyen.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Nguyễn Đức Dũng</b><br>Giám đốc Kinh doanh, Boehringer Ingelheim Việt Nam</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Khóa học của The New Leaders mang lại giá trị to lớn vì các nhà lãnh đạo ở vị trí cao hơn phải đối mặt với những yêu cầu ngày càng tăng về kỹ năng trí tuệ cảm xúc. Nhận thức rõ điều này là yếu tố thiết yếu để đạt được hiệu suất tối ưu.”</blockquote><figcaption><img src="img/av-hoang-dung.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Hoàng Việt Dũng</b><br>Giám đốc, Grant Thornton Việt Nam</span></figcaption></figure><figure class="q" aria-roledescription="slide"><blockquote>“Khoá học của The New Leaders giúp tôi tìm ra giá trị cốt lõi của mình và có thêm nhiều mối quan hệ ý nghĩa. Chính phương pháp huấn luyện đi vào bản chất cá nhân đã giúp tôi rất nhiều trong việc xây dựng thương hiệu cá nhân và trở nên hiệu quả hơn trong vai trò một người lãnh đạo.”</blockquote><figcaption><img src="img/av/quang.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Hồ Minh Quang</b><br>Vice President, Pudong Prime International</span></figcaption></figure></div>
-<div class="logos in" style="--i:4"><p>Cùng <b>100+</b> doanh nghiệp</p><div class="track"><div class="row"><div class="set"><img src="img/logos/vietcombank.png" alt="Vietcombank" loading="lazy"><img src="img/logos/vietinbank.png" alt="VietinBank" loading="lazy"><img src="img/logos/techcombank.png" alt="Techcombank" loading="lazy"><img src="img/logos/sanofi.png" alt="Sanofi" loading="lazy"><img src="img/logos/heineken.png" alt="Heineken" loading="lazy"><img src="img/logos/boehringer.png" alt="Boehringer Ingelheim" loading="lazy"><img src="img/logos/mufg.png" alt="MUFG" loading="lazy"><img src="img/logos/deheus.png" alt="De Heus" loading="lazy"><img src="img/logos/marriott.png" alt="Marriott" loading="lazy"><img src="img/logos/rmit.png" alt="RMIT" loading="lazy"></div><div class="set" aria-hidden="true"><img src="img/logos/vietcombank.png" alt="" loading="lazy"><img src="img/logos/vietinbank.png" alt="" loading="lazy"><img src="img/logos/techcombank.png" alt="" loading="lazy"><img src="img/logos/sanofi.png" alt="" loading="lazy"><img src="img/logos/heineken.png" alt="" loading="lazy"><img src="img/logos/boehringer.png" alt="" loading="lazy"><img src="img/logos/mufg.png" alt="" loading="lazy"><img src="img/logos/deheus.png" alt="" loading="lazy"><img src="img/logos/marriott.png" alt="" loading="lazy"><img src="img/logos/rmit.png" alt="" loading="lazy"></div></div></div></div>
-</section>
-<script>
-(() => {
-  const sec = document.getElementById('l6').querySelector('.s6');
-  window.lwiReveal(sec, 'on');
-  const list = sec.querySelector('.quotes'), cards = [...list.children], [prev, next] = sec.querySelectorAll('.arw');
-  const step = () => cards[1].offsetLeft - cards[0].offsetLeft;
-  const per = () => Math.max(1, Math.round(list.clientWidth / step()));
-  const update = () => { prev.disabled = list.scrollLeft < 4; next.disabled = list.scrollLeft + list.clientWidth > list.scrollWidth - 4; };
-  sec.querySelectorAll('.arw').forEach(b => b.addEventListener('click', () => list.scrollBy({ left: Number(b.dataset.dir) * step() * per() })));
-  list.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { next.click(); e.preventDefault(); } if (e.key === 'ArrowLeft') { prev.click(); e.preventDefault(); } });
-  list.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-  addEventListener('resize', update); update();
-})();
 </script></div>
 <div id="l9" class="lwi-sec"><section class="s9" id="chi-phi" aria-labelledby="h-s9">
 <div class="top"><div><p class="eyebrow in">Chi phí đầu tư</p><h2 id="h-s9" class="in" style="--i:1">Chi phí đầu tư cho 2 ngày học</h2></div><p class="lead in" style="--i:2">Một mức học phí cho mọi học viên. Doanh nghiệp cử đội đi cùng nhau được giá theo nhóm.</p></div>
