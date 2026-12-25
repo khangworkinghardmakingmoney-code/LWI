@@ -1,6 +1,6 @@
 # Leading with Impact · Landing page
 
-Trang đăng ký lớp **Leading with Impact** (19–20/12/2026, TSA Thảo Điền) của The New Leaders.
+Trang đăng ký lớp **Leading with Impact** (16–17/1/2027, TSA Thảo Điền) của The New Leaders.
 HTML tĩnh, chạy bằng GitHub Pages: https://khangworkinghardmakingmoney-code.github.io/LWI/
 
 ## Thư mục
