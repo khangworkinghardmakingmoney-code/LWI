@@ -154,23 +154,7 @@
 #l2 .eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:600;color:var(--coral-ink)}
 #l2 .eyebrow i{width:24px;height:2px;background:var(--coral)}
 #l2 h2{font:500 clamp(34px,3.3vw,50px)/1.06 "Be Vietnam Pro",sans-serif;letter-spacing:-.03em;margin:0;max-width:19ch;text-wrap:balance}
-#l2 .states{margin:20px 0 0;font-size:clamp(17px,1.3vw,19px);line-height:1.55;max-width:54ch}
-#l2 .states b{font-weight:600;background:linear-gradient(#ffd5c7,#ffd5c7) 0 88%/0 .38em no-repeat;transition:background-size .6s cubic-bezier(.2,.7,.2,1)}
-#l2 .on .states b{background-size:100% .38em}
-#l2 .on .states b:nth-of-type(2){transition-delay:.12s}
-#l2 .on .states b:nth-of-type(3){transition-delay:.24s}
-#l2 .on .states b:nth-of-type(4){transition-delay:.36s}
 #l2 .lab{margin:0 0 0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
-#l2 .who ul{margin:12px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:32px;border-top:2px solid var(--ink)}
-#l2 .who li{position:relative;padding:16px 0 18px;border-bottom:1px solid var(--line);transition:padding .25s}
-#l2 .who li::before{content:"";position:absolute;left:0;top:16px;bottom:18px;width:3px;background:var(--coral);transform:scaleY(0);transform-origin:top;transition:transform .25s}
-#l2 .who li:hover{padding-left:14px}
-#l2 .who li:hover::before{transform:none}
-#l2 .who b{display:block;font:500 18px/1.3 "Be Vietnam Pro",sans-serif;letter-spacing:-.01em}
-#l2 .who span{display:block;color:var(--mute);font-size:15px;margin-top:4px}
-#l2 .stat{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:end;margin:0;color:var(--mute);font-size:15px}
-#l2 .stat b{font:500 clamp(48px,4.2vw,64px)/.85 "Be Vietnam Pro",sans-serif;letter-spacing:-.04em;color:var(--coral)}
-#l2 .stat small{display:block;margin-top:2px;font-size:13px}
 #l2 .form{background:var(--ink);color:#fff;padding:28px 28px 24px;display:flex;flex-direction:column}
 #l2 .form .lab{color:#ffb59c}
 #l2 .form p.t{font:500 24px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:-.02em;margin:10px 0 18px;text-wrap:balance}
@@ -206,15 +190,10 @@
 #l2 .sent .fields{display:none}
 #l2 .sent .done{display:block}
 #l2 .done p{color:#cfc8c3;margin:0}
-@media (max-width:1100px){#l2 .grid{grid-template-columns:1fr 1fr}
-#l2 .who ul{grid-template-columns:1fr}}
+@media (max-width:1100px){#l2 .grid{grid-template-columns:1fr 1fr}}
 @media (max-width:819px){#l2 .grid{grid-template-columns:1fr}
-#l2 .who ul{grid-template-columns:1fr 1fr}
 #l2 .s2{padding-bottom:0}
 #l2 .form{margin:0 calc(var(--pad)*-1);padding:28px var(--pad) 32px}}
-@media (max-width:560px){#l2 .who ul{grid-template-columns:1fr}
-#l2 .ticket{grid-template-columns:1fr 1fr}
-#l2 .stat{grid-template-columns:1fr;gap:8px}}
 @media (prefers-reduced-motion:no-preference){#l2 .in{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
 #l2 .on .in{opacity:1;transform:none}}
 #l2 .form{background:radial-gradient(60% 70% at 78% 30%,rgba(255,79,33,.30),transparent 60%),radial-gradient(40% 50% at 8% 100%,rgba(255,79,33,.12),transparent 70%),var(--ink)}
@@ -283,71 +262,6 @@
 #l6 .set{flex-wrap:wrap}
 #l6 .quotes{scroll-behavior:auto}}
 #l6 .q:hover,#l6 .q:focus-within{background:radial-gradient(60% 70% at 78% 30%,rgba(255,79,33,.30),transparent 60%),radial-gradient(40% 50% at 8% 100%,rgba(255,79,33,.12),transparent 70%),var(--ink)}
-#l3{--ink:#141110;--mute:#5f5853;--line:#e6e0db;--coral:#FF4F21;--coral-ink:#c73a12;--pad:clamp(20px,5.6vw,80px);--ease:cubic-bezier(.2,.7,.2,1)}
-#l3 *{box-sizing:border-box}
-#l3,#l3{margin:0}
-#l3{font:400 17px/1.55 "Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
-#l3 .s3{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(56px,8vh,88px) var(--pad)}
-#l3 .top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-bottom:clamp(28px,4vh,40px)}
-#l3 .eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:600;color:var(--coral-ink)}
-#l3 .eyebrow i{width:24px;height:2px;background:var(--coral)}
-#l3 h2{font:500 clamp(34px,3.3vw,50px)/1.06 "Be Vietnam Pro",sans-serif;letter-spacing:-.03em;margin:0}
-#l3 .top p.sub{margin:12px 0 0;color:var(--mute);max-width:52ch}
-#l3 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;padding:15px 22px;transition:background .2s,transform .12s}
-#l3 .btn svg{width:18px;height:18px;transition:transform .2s}
-#l3 .btn:hover{background:#2e2826}
-#l3 .btn:hover svg{transform:translateX(3px)}
-#l3 .btn:active{transform:translateY(1px)}
-#l3 .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-#l3 .grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,4vw,56px);align-items:stretch}
-#l3 .lab{display:block;height:18px;line-height:18px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--mute);margin:0 0 10px}
-#l3 .list{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink);display:flex;flex-direction:column;height:calc(100% - 28px)}
-#l3 .list li{flex:1;display:flex;flex-direction:column;border-bottom:1px solid var(--line)}
-#l3 .tab{all:unset;box-sizing:border-box;cursor:pointer;flex:1;position:relative;display:grid;grid-template-columns:30px 1fr 26px;gap:14px;align-items:center;padding:14px 18px 14px 18px;transition:background .3s}
-#l3 .tab::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;background:var(--a);transform:scaleY(0);transition:transform .3s var(--ease)}
-#l3 .tab>:first-child{font-style:normal;font-size:13px;font-weight:600;color:#a8a19c;font-variant-numeric:tabular-nums;transition:color .3s}
-#l3 .tab>:nth-child(2) *{font:inherit;color:inherit}
-#l3 .tab>:nth-child(2){display:block;font:500 clamp(18px,1.45vw,21px)/1.3 "Be Vietnam Pro",sans-serif;letter-spacing:-.01em;color:#8f8782;transition:color .3s,transform .3s var(--ease)}
-#l3 .tab svg{width:24px;height:24px;color:#b8b1ac;transform:rotate(45deg);transition:color .3s,transform .3s var(--ease)}
-#l3 .tab:hover{background:color-mix(in srgb,var(--at) 35%,transparent)}
-#l3 .tab:hover>:nth-child(2){color:var(--a)}
-#l3 .tab:hover svg{color:var(--a);transform:translate(3px,3px) rotate(45deg)}
-#l3 .tab[aria-selected=true]{background:var(--at)}
-#l3 .tab[aria-selected=true]::before{transform:none}
-#l3 .tab[aria-selected=true]>:first-child,#l3 .tab[aria-selected=true]>:nth-child(2){color:var(--a)}
-#l3 .tab[aria-selected=true]>:nth-child(2){transform:translateX(4px)}
-#l3 .tab[aria-selected=true] svg{color:var(--a);transform:translate(3px,3px) rotate(45deg)}
-#l3 .tab:focus-visible{outline:2px solid var(--a);outline-offset:-2px}
-#l3 .stage{display:grid;margin-top:28px}
-#l3 .panel{grid-area:1/1;display:grid;grid-template-columns:1fr 1fr;background:var(--at);visibility:hidden;min-height:440px}
-#l3 .panel.on{visibility:visible;animation:pin-l3 .45s var(--ease)}
-@keyframes pin-l3{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-#l3 .panel .txt{padding:clamp(24px,2.6vw,40px);display:flex;flex-direction:column}
-#l3 .panel small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--a)}
-#l3 .panel h3{font:500 clamp(26px,2.3vw,34px)/1.12 "Be Vietnam Pro",sans-serif;letter-spacing:-.02em;margin:12px 0 14px;color:var(--ink);text-wrap:balance}
-#l3 .panel p{margin:0;color:#3d3734;font-size:16px;line-height:1.6}
-#l3 .panel mark{color:var(--a);font-weight:600;background:linear-gradient(#fff,#fff) 0 88%/0 38% no-repeat;padding:0 1px;transition:background-size .6s var(--ease)}
-#l3 .panel.lit mark{background-size:100% 38%}
-#l3 .panel.lit mark:nth-of-type(2){transition-delay:.1s}
-#l3 .panel.lit mark:nth-of-type(3){transition-delay:.2s}
-#l3 .panel .day{margin-top:auto;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--a) 30%,transparent);font-size:14px;color:var(--mute)}
-#l3 .panel .day b{color:var(--a);font-weight:600}
-#l3 .panel figure{margin:0;position:relative;overflow:hidden;background:var(--a)}
-#l3 .panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
-#l3 .panel:hover img{transform:scale(1.03)}
-@media (max-width:1100px){#l3 .panel{grid-template-columns:1fr;grid-template-rows:240px auto}
-#l3 .panel figure{order:-1}}
-@media (max-width:899px){#l3 .top{grid-template-columns:1fr}
-#l3 .grid{grid-template-columns:1fr}
-#l3 .stage{display:none}
-#l3 .list{height:auto}
-#l3 .list li{flex:none}
-#l3 .tab{grid-template-columns:26px 1fr 22px;padding:16px 12px}
-#l3 .list .panel{visibility:visible;min-height:0;grid-template-rows:200px auto;margin:0 0 12px}}
-@media (prefers-reduced-motion:no-preference){#l3 .in{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
-#l3 .on-load .in{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){#l3 .panel mark{transition:none}
-#l3 .panel.on{animation:none}}
 #l4{--ink:#141110;--mute:#5f5853;--line:#e6e0db;--coral:#FF4F21;--coral-ink:#c73a12;--pad:clamp(20px,5.6vw,80px);--ease:cubic-bezier(.2,.7,.2,1)}
 #l4 *{box-sizing:border-box}
 #l4,#l4{margin:0}
@@ -723,11 +637,63 @@
 #l8 .tag{font-size:38px}
 #l8 .cols{gap:28px 20px}}
 html{scroll-behavior:smooth}html,body{margin:0}body{background:#fff}
-#giu-cho,#noi-dung,#giang-vien,#loi-ke,#chi-phi,#hoi-dap{scroll-margin-top:16px}
+#giu-cho,#noi-dung,#giang-vien,#loi-ke,#chi-phi,#hoi-dap,#dang-ky{scroll-margin-top:16px}
+#doanh-nghiep{scroll-margin-top:32px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#l1 .lead{text-wrap:pretty}
+#l1 .price{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:28px 0 0;line-height:1.1}
+#l1 .price s{font-size:18px;color:#cfc8c3}
+#l1 .price b{font:500 clamp(30px,2.6vw,38px)/1.1 "Be Vietnam Pro",sans-serif;letter-spacing:-.03em}
+#l1 .price .off{background:var(--coral);color:var(--ink);font-size:14px;font-weight:600;line-height:1.3;padding:4px 10px}
+#l1 .price+.btns{margin-top:20px}
+#l2 .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0;padding-bottom:10px;border-bottom:2px solid var(--ink);font-size:14px;font-weight:600}
+#l2 .cols span+span{color:var(--coral-ink)}
+#l2 .pains{list-style:none;margin:0;padding:0}
+#l2 .pains li{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+#l2 .pains b{font:500 19px/1.35 "Be Vietnam Pro",sans-serif;letter-spacing:-.01em;text-wrap:balance}
+#l2 .pains span{text-wrap:balance;font-size:17px;line-height:1.45;color:var(--coral-ink)}
+#l2 .for{margin:0;color:var(--mute);font-size:16px}
+#l2 .ticket,#l7 .ticket{grid-template-columns:1fr 1fr}
+.ticket s{color:#9d948f;margin-right:4px}
+.ticket b{font-weight:600}
+@media (min-width:820px){#l2 .why{justify-content:flex-start;gap:36px}
+#l2 .why h2{max-width:none}
+#l2 .pains li{padding:26px 0}}
+@media (max-width:639px){#l2 .cols{grid-template-columns:auto auto;justify-content:start}
+#l2 .pains li{grid-template-columns:1fr;gap:4px;padding:14px 0}
+#l2 .pains b{font-size:18px}
+#l2 .pains span{font-size:16px}
+#l2 .why{gap:24px}}
+#l1 .proof{display:flex;flex-wrap:wrap;gap:6px 24px;margin:24px 0 0;font-size:15px;line-height:1.4;color:#cfc8c3}
+#l1 .proof b{color:#fff;font-weight:600}
+.fe{display:block;font-size:13px;line-height:1.4;color:#ff8a6b;margin-top:5px}
+.fe:empty{display:none}
+.consent+.fe{margin:-8px 0 14px}
+#l2 .btn svg,#l7 .btn svg{flex:none}
+#l2 .btn,#l7 .btn{text-align:center;line-height:1.35}
+#l7 .f input,#l7 .f select{font-size:16px}
+#l7 .end{grid-template-columns:1fr}
+#l2 .done a,#l7 .done a{color:#fff;font-weight:600;text-underline-offset:3px}
+#l2 .done .cal,#l7 .done .cal{margin-top:16px}
+#l9 .was{margin:0 0 4px;font-size:18px;line-height:1.2;color:var(--mute)}
+#l9 .hd+div{flex:1;display:flex;flex-direction:column;justify-content:flex-end}
+#l9 .duo{display:flex;flex-wrap:wrap;gap:12px}
+#l9 .btn--o{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}
+#l9 .btn--o:hover{background:var(--ink);color:#fff}
+.mbar{display:none}
+@media (max-width:639px){#l2 .two{grid-template-columns:1fr;gap:0}
+#l9 .duo{width:100%}
+.mbar:not([hidden]){position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:#141110;border-top:1px solid #3a3432;color:#fff;font:400 13px/1.35 "Hanken Grotesk",system-ui,sans-serif}
+.mbar p{margin:0}
+.mbar b{display:block;font-size:17px;font-weight:600}
+.mbar p>span{color:#cfc8c3}
+.mbar s{margin-right:4px;font-size:13px;font-weight:400;color:#cfc8c3}
+.mbar a{flex:none;display:flex;align-items:center;min-height:46px;padding:0 22px;background:#FF4F21;color:#141110;font-size:16px;font-weight:600;text-decoration:none}
+.mbar a:focus-visible{outline:2px solid #fff;outline-offset:2px}}
 .lwi-sec+.lwi-sec{border-top:1px solid #e6e0db}
 #l8{border-top:0!important}
 body{padding-bottom:0}
-#l2 .s2,#l3 .s3,#l4 .s4,#l5 .s5,#l6 .s6,#l9 .s9,#l7 .s7{min-height:0}
+#l2 .s2,#l4 .s4,#l5 .s5,#l6 .s6,#l9 .s9,#l7 .s7{min-height:0}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style><script>
 // each section's entrance runs once, when it first comes into view
@@ -737,6 +703,36 @@ window.lwiReveal = (el, cls) => {
   io.observe(el);
 };
 </script><script>
+// Dán mã GTM (GTM-XXXXXXX) vào đây để bật đo lường. GA4, Clarity và Meta Pixel cài trong container đó.
+const LWI_GTM_ID = '';
+window.dataLayer = window.dataLayer || [];
+window.lwiTrack = (event, data) => window.dataLayer.push({ event, ...data }); // không bao giờ gửi tên, email, số điện thoại
+if (LWI_GTM_ID) {
+  window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+  const g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtm.js?id=' + LWI_GTM_ID;
+  document.head.appendChild(g);
+}
+// Nguồn đăng ký: nhớ nguồn đầu tiên và gần nhất trong 90 ngày, gửi kèm form
+(() => {
+  const KEY = 'tnl_touch', DAYS = 90, FIELDS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+  const q = new URLSearchParams(location.search);
+  let t = {};
+  try { t = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+  if (t.first && Date.now() - Date.parse(t.first.time) > DAYS * 864e5) t = {};
+  if (q.get('utm_source')) {
+    const hit = { time: new Date().toISOString() };
+    FIELDS.forEach(k => { hit[k] = (q.get(k) || '').slice(0, 150); });
+    t.first = t.first || hit;
+    t.last = hit;
+  }
+  if (q.get('ref')) t.ref = q.get('ref').slice(0, 150);
+  try { localStorage.setItem(KEY, JSON.stringify(t)); } catch (e) {}
+  window.lwiTouch = () => {
+    const out = { ref: t.ref || '' };
+    ['first', 'last'].forEach(n => ['time', ...FIELDS].forEach(k => { out[n + '_' + k] = (t[n] && t[n][k]) || ''; }));
+    return out;
+  };
+})();
 // Forms → Google Sheet through Apps Script (google-apps-script/lwi-register.gs)
 const LWI_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxTG6oDFOap3APv7gVnlpDe0cF6L51svT4CQaNuRCTcUsRk8YIuMJmB3MRL_Ak46Qqv/exec';
 window.lwiSubmit = async (f, err, ok) => {
@@ -745,15 +741,60 @@ window.lwiSubmit = async (f, err, ok) => {
   btn.disabled = true; btn.textContent = 'Đang gửi...';
   try {
     // form-urlencoded keeps it a simple request, so there is no CORS preflight
-    const res = await fetch(LWI_ENDPOINT, { method: 'POST', body: new URLSearchParams(new FormData(f)) });
+    const body = new URLSearchParams(new FormData(f));
+    Object.entries(window.lwiTouch()).forEach(([k, v]) => body.set(k, v));
+    body.set('group_size', f.elements.registration_type.selectedOptions[0].dataset.size);
+    if (!body.get('source')) body.set('source', 'Không chọn'); // không bắt buộc, nhưng Apps Script bản cũ từ chối ô trống
+    const res = await fetch(LWI_ENDPOINT, { method: 'POST', body });
     const data = await res.json();
     if (!data.ok) throw new Error(data.error);
+    window.lwiTrack('generate_lead', { form_id: f.id, registration_type: body.get('registration_type') || '', utm_campaign: body.get('last_utm_campaign') || '' });
     ok();
   } catch (e) {
     err.textContent = e.message === 'free_email'
       ? 'Vui lòng dùng email doanh nghiệp. Lớp không nhận email cá nhân như Gmail, Yahoo, Outlook.'
       : 'Chưa gửi được, bạn vui lòng thử lại hoặc email info@thenewleaders.asia.';
   } finally { btn.disabled = false; btn.innerHTML = label; }
+};
+// Chỉ nhận email doanh nghiệp. Khớp đúng tên miền cá nhân, để không chặn nhầm ten@mail.congty.com.vn. Giữ giống lwi-register.gs
+const LWI_FREE = /@((gmail|googlemail|ymail|rocketmail|hotmail|msn|icloud|aol|protonmail)\.[a-z.]+|(yahoo|outlook|live)\.([a-z]{2,3}|com?\.[a-z]{2})|(me|mac|zoho|mail|qq|163|126)\.com|(proton|pm)\.me|gmx\.(com|net|de)|yandex\.(com|ru))$/i;
+const LWI_ASK = {
+  name: 'Vui lòng nhập họ và tên.', phone: 'Vui lòng nhập số điện thoại.', email: 'Vui lòng nhập email doanh nghiệp.',
+  title: 'Vui lòng nhập chức danh.', company: 'Vui lòng nhập tên công ty.', registration_type: 'Vui lòng chọn hình thức đăng ký.',
+  consent: 'Vui lòng đánh dấu đồng ý chia sẻ thông tin và hình ảnh để giữ chỗ.',
+};
+window.lwiCheck = (f, i) => {
+  const v = i.value.trim();
+  if (i.type === 'checkbox') return i.checked ? '' : LWI_ASK[i.name];
+  if (!v) return LWI_ASK[i.name];
+  if (i.name === 'email') {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'Email chưa đúng, ví dụ: ten@congty.com.';
+    if (LWI_FREE.test(v)) return 'Vui lòng dùng email doanh nghiệp. Lớp không nhận email cá nhân như Gmail, Yahoo, Outlook.';
+  }
+  if (i.name === 'phone' && !/^((\+84|0084|0)\d{8,10}|(\+|00)[1-9]\d{7,14})$/.test(v.replace(/[\s.()-]/g, ''))) return 'Số điện thoại chưa đúng, ví dụ: 0901 234 567.';
+  return '';
+};
+window.lwiForm = (f, err) => {
+  const show = (i, msg) => {
+    const box = i.closest('.f, .consent'), id = f.id + '-' + i.name + '-e';
+    let m = document.getElementById(id);
+    if (!m) { m = document.createElement('small'); m.className = 'fe'; m.id = id; box.classList.contains('consent') ? box.after(m) : box.append(m); }
+    m.textContent = msg;
+    i.setAttribute('aria-invalid', String(!!msg)); msg ? i.setAttribute('aria-describedby', id) : i.removeAttribute('aria-describedby');
+  };
+  let started = false;
+  const recheck = e => {
+    if (!started && e.isTrusted) { started = true; window.lwiTrack('form_start', { form_id: f.id }); }
+    if (e.target.getAttribute('aria-invalid') === 'true') { show(e.target, window.lwiCheck(f, e.target)); if (!f.querySelector('[aria-invalid=true]')) err.textContent = ''; }
+  };
+  f.addEventListener('input', recheck); f.addEventListener('change', recheck);
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = [...f.querySelectorAll('[required]')].filter(i => { const m = window.lwiCheck(f, i); show(i, m); return m; });
+    if (bad.length) { err.textContent = 'Còn ' + bad.length + ' mục cần xem lại ở trên.'; bad[0].focus(); return; }
+    err.textContent = '';
+    window.lwiSubmit(f, err, () => { f.classList.add('sent'); f.querySelector('.done').focus(); });
+  });
 };
 </script></head>
 <body>
@@ -762,14 +803,16 @@ window.lwiSubmit = async (f, err, ok) => {
 <section class="hero" id="main" aria-labelledby="h1">
 <header class="bar"><a href="https://thenewleaders.asia/vi/" aria-label="The New Leaders"><img src="img/tnl-white.svg" alt="The New Leaders" width="164" height="78"></a>
 <nav aria-label="Trang khoá học"><a href="#loi-ke">Lời kể học viên</a><a href="#noi-dung">Nội dung 2 ngày</a><a href="#giang-vien">Giảng viên</a><a href="#giu-cho">Thông tin lớp</a></nav>
-<a class="btn btn--s" href="#giu-cho">Đăng ký giữ chỗ</a></header>
+<a class="btn btn--s" href="#giu-cho">Đăng ký lớp 16–17/1</a></header>
 <div class="grid">
  <div class="copy">
   <p class="eyebrow in" style="--i:0">Chương trình Đào tạo Cá nhân – Accredited by ICF</p>
   <h1 id="h1" class="in" style="--i:1">Leading with <em>Impact</em></h1>
-  <p class="sub in" style="--i:2">Master Workplace Communication &amp; Influence</p>
-  <p class="lead in" style="--i:3">Lớp học cho quản lý và lãnh đạo muốn giao tiếp rõ ràng và tạo ảnh hưởng tốt hơn, từ cuộc họp với cấp trên đến những cuộc trò chuyện khó với đội ngũ, trong giai đoạn chuyển đổi AI.</p>
-  <div class="btns in" style="--i:4"><a class="btn" href="#giu-cho">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link" href="#noi-dung">Xem nội dung 2 ngày <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <p class="sub in" style="--i:2">Hai ngày luyện giữ bình tĩnh, lắng nghe và góp ý</p>
+  <p class="lead in" style="--i:3">Dành cho quản lý và lãnh đạo dẫn dắt đội ngũ qua chuyển đổi AI.</p>
+  <p class="price in" style="--i:4"><span class="vh">Giá gốc </span><s>15.000.000đ</s> <span class="vh">Còn </span><b>10.000.000đ</b> <span class="off">Giảm 5.000.000đ</span></p>
+  <div class="btns in" style="--i:4"><a class="btn" href="#giu-cho">Đăng ký lớp 16–17/1 <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link" href="#noi-dung">Xem nội dung 2 ngày <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <p class="proof in" style="--i:5"><span><b>4,9/5</b> điểm trung bình các kỳ đào tạo</span><span><b>2.000+</b> quản lý đã học cùng The New Leaders</span></p>
  </div>
  <div class="pwrap"><figure class="photo"><img src="img/lwi-hero.jpg" alt="Chị Ngân Trần đứng lớp, cười nói với các học viên đang ngồi nghe" width="1600" height="1066" fetchpriority="high"></figure><button type="button" class="cce-h" data-cert aria-haspopup="dialog" aria-label="ICF Continuing Coach Education, 13 giờ CCE. Xem chứng nhận mẫu"><img src="img/icf-cce.png" alt="" width="120" height="118"></button></div>
 </div>
@@ -784,45 +827,32 @@ window.lwiSubmit = async (f, err, ok) => {
 </script></div>
 <div id="l2" class="lwi-sec"><section class="s2" id="vi-sao" aria-labelledby="h-vs"><div class="grid">
  <div class="why">
-  <div>
-   <p class="eyebrow in">Vì sao lúc này</p>
-   <h2 id="h-vs" class="in" style="--i:1">Chuyển đổi AI yêu cầu Trí tuệ Cảm xúc và Khả năng Lãnh đạo toàn diện</h2>
-   <p class="states in" style="--i:2">Trong cùng một đội ngũ, có người <b>hào hứng</b>, người <b>lo lắng</b>, người <b>im lặng</b> và người <b>mất kết nối</b> khi thực hành chuyển đổi. Người lãnh đạo phải có thể nói chuyện với tất cả, để đưa đội ngũ đến thành công.</p>
-  </div>
-  <div class="who in" style="--i:3"><p class="lab">Lớp dành cho</p><ul><li><b>CEO, Founder, C-level</b><span>Cần cả công ty đi cùng một hướng khi quy trình và vai trò thay đổi.</span></li><li><b>HR Director, People &amp; Culture</b><span>Duy trì gắn kết và niềm tin trong lúc tái cấu trúc.</span></li><li><b>L&amp;D Manager</b><span>Tìm chương trình đào tạo Trí tuệ Cảm xúc có thực hành thực tiễn cho đội ngũ quản lý.</span></li><li><b>Senior Manager</b><span>Cải thiện khả năng lãnh đạo và giao tiếp với đội ngũ.</span></li></ul></div>
-  <p class="stat in" style="--i:4"><b>23%</b><span>nhân viên gắn kết với công việc thông qua sức ảnh hưởng của người quản lý.<small>Gallup, State of the Global Workplace 2024</small></span></p>
+  <h2 id="h-vs" class="in">Bạn đang gặp tình huống nào?</h2>
+  <div class="in" style="--i:1"><p class="cols"><span>Hôm nay</span><span>Sau 2 ngày</span></p><ul class="pains"><li><b>Mất bình tĩnh khi bị áp lực</b><span>Dừng một nhịp, rồi mới đáp lại.</span></li><li><b>Nhân sự né tránh khi cần trao đổi thành thật</b><span>Hỏi và lắng nghe để đội dám nói điều họ nghĩ.</span></li><li><b>Né chuyện khó, đến lúc nói thì thành cãi nhau</b><span>Đi qua bất đồng mà vẫn giữ được mối quan hệ.</span></li><li><b>Góp ý chung chung, người nghe phòng thủ</b><span>Góp ý đúng hành vi, đúng lúc.</span></li><li><b>Nói xong rồi thôi, tuần sau lại như cũ</b><span>Thúc đẩy thay đổi và triển&nbsp;khai kế hoạch hiệu quả.</span></li></ul></div>
+  <p class="for in" style="--i:2">Dành cho CEO, Founder, HR Director, L&amp;D Manager và Senior Manager.</p>
  </div>
  <form class="form in" style="--i:2" id="giu-cho" novalidate aria-labelledby="h-form"><input type="hidden" name="form" value="Giữ chỗ (đầu trang)"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="lab">Giữ chỗ</p>
   <div class="fields">
-   <p class="t" id="h-form">Để lại thông tin, TNL gọi xác nhận chỗ trong 24 giờ</p>
-   <dl class="ticket"><div><dt>Ngày học</dt><dd>16–17/1/2027</dd></div><div><dt>Địa điểm</dt><dd>TSA Thảo Điền</dd></div><div><dt>Giảng viên</dt><dd>Ngân Trần</dd></div></dl>
+   <p class="t" id="h-form">Để lại thông tin, TNL gọi bạn trong 24 giờ</p>
+   <dl class="ticket"><div><dt>Ngày học</dt><dd>16–17/1/2027</dd></div><div><dt>Địa điểm</dt><dd>TSA Thảo Điền</dd></div><div><dt>Giảng viên</dt><dd>Ngân Trần</dd></div><div><dt>Học phí</dt><dd><span class="vh">Giá gốc </span><s>15.000.000đ</s> <span class="vh">Còn </span><b>10.000.000đ</b></dd></div></dl>
    <label class="f"><span>Họ và tên <em>*</em></span><input name="name" autocomplete="name" required></label>
    <div class="two"><label class="f"><span>Số điện thoại <em>*</em></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label><label class="f"><span>Email doanh nghiệp <em>*</em></span><input name="email" type="email" autocomplete="email" placeholder="ten@congty.com" required></label></div>
+   <label class="f"><span>Bạn đăng ký cho ai? <em>*</em></span><select name="registration_type" required><option value="">Chọn một</option><option value="ca_nhan" data-size="1">Cá nhân</option><option value="nhom_3" data-size="3">Nhóm 3 Lãnh đạo</option><option value="nhom_5" data-size="5">Nhóm 5 Lãnh đạo</option></select></label>
    <div class="two"><label class="f"><span>Chức danh <em>*</em></span><input name="title" autocomplete="organization-title" required></label><label class="f"><span>Công ty <em>*</em></span><input name="company" autocomplete="organization" required></label></div>
-   <label class="f"><span>Bạn biết lớp qua đâu? <em>*</em></span><select name="source" required><option value="">Chọn một</option><option>LinkedIn</option><option>Facebook</option><option>Bạn bè, đồng nghiệp giới thiệu</option><option>Google</option><option>Sự kiện của The New Leaders</option><option>Khác</option></select></label>
+   <label class="f"><span>Bạn biết lớp qua đâu?</span><select name="source"><option value="">Chọn một</option><option>LinkedIn</option><option>Facebook</option><option>Bạn bè, đồng nghiệp giới thiệu</option><option>Google</option><option>Sự kiện của The New Leaders</option><option>Khác</option></select></label>
    <label class="consent"><input type="checkbox" name="consent" required><span>Tôi đồng ý chia sẻ thông tin và hình ảnh cá nhân tại sự kiện với The New Leaders. <em>*</em></span></label>
    <p class="err" id="err" role="alert"></p>
-   <button class="btn" type="submit">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-   <p class="note">Số chỗ có hạn, xác nhận theo thứ tự đăng ký.</p>
+   <button class="btn" type="submit">Đăng ký ngay <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </div>
-  <div class="done" tabindex="-1"><p class="t">Đã nhận thông tin của bạn</p><p>The New Leaders sẽ liên hệ xác nhận chỗ trong vòng 24 giờ.</p></div>
+  <div class="done" tabindex="-1"><p class="t">Đã nhận thông tin của bạn</p><p>The New Leaders sẽ gọi bạn trong 24 giờ.</p><p class="cal"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Leading%20with%20Impact%20%C2%B7%20The%20New%20Leaders&amp;dates=20270116/20270118&amp;location=T%C3%B2a%20nh%C3%A0%20TSA%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20TP.HCM" target="_blank" rel="noopener">Thêm lớp 16–17/1 vào Google Calendar ↗</a></p></div>
  </form>
 </div></section>
 <script>
 (() => {
   const sec = document.getElementById('l2').querySelector('.s2');
   window.lwiReveal(sec, 'on');
-  const f = document.getElementById('giu-cho'), err = document.getElementById('err');
-  f.addEventListener('submit', e => {
-    e.preventDefault();
-    let bad = null;
-    const FREE = /@(gmail|googlemail|yahoo|ymail|rocketmail|hotmail|outlook|live|msn|icloud|me|mac|aol|proton|protonmail|pm|zoho|gmx|yandex|mail|qq|163|126)\.[a-z.]+$/i;
-    let freeMail = false;
-    for (const i of f.querySelectorAll('input[required], select[required]')) { let ok = i.type === 'checkbox' ? i.checked : (i.value.trim() && i.checkValidity()); if (ok && i.type === 'email' && FREE.test(i.value.trim())) { ok = false; if (!bad) freeMail = true; } i.setAttribute('aria-invalid', String(!ok)); if (!ok && !bad) bad = i; }
-    if (bad) { err.textContent = bad.type === 'checkbox' ? 'Vui lòng đánh dấu đồng ý chia sẻ thông tin và hình ảnh để giữ chỗ.' : freeMail ? 'Vui lòng dùng email doanh nghiệp. Lớp không nhận email cá nhân như Gmail, Yahoo, Outlook.' : 'Vui lòng điền đủ các ô có dấu *.'; bad.focus(); return; }
-    err.textContent = ''; const ok = () => { f.classList.add('sent'); f.querySelector('.done').focus(); }; window.lwiSubmit ? window.lwiSubmit(f, err, ok) : ok();
-  });
+  window.lwiForm(document.getElementById('giu-cho'), document.getElementById('err'));
 })();
 </script></div>
 <div id="l6" class="lwi-sec"><section class="s6" id="loi-ke" aria-labelledby="h-s6">
@@ -846,39 +876,9 @@ window.lwiSubmit = async (f, err, ok) => {
   addEventListener('resize', update); update();
 })();
 </script></div>
-<div id="l3" class="lwi-sec"><section class="s3" id="sau-2-ngay" aria-labelledby="h-s3">
-<div class="top"><div><p class="eyebrow in">Thay đổi nhỏ, tác động lớn</p><h2 id="h-s3" class="in" style="--i:1">Bạn đang gặp tình huống nào?</h2>
-<p class="sub in" style="--i:2">Chương trình Leading with Impact được thiết kế nhằm giải quyết các tình huống thực tế mà cấp lãnh đạo gặp hàng ngày.</p></div>
-<a class="btn in" style="--i:3" href="#giu-cho">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-<div class="grid"><div class="in" style="--i:3"><span class="lab">Hôm nay</span><ul class="list" role="tablist" aria-label="Tình huống hôm nay"><li><button class="tab" role="tab" type="button" id="t0" aria-controls="p0" aria-selected="true" tabindex="0" style="--a:#E8461A;--at:#FFE2D6"><i>01</i><b>Phản ứng mất bình tĩnh khi đặt dưới áp lực.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li><li><button class="tab" role="tab" type="button" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1" style="--a:#2F57D9;--at:#DCE5FB"><i>02</i><b>Họp xong ai cũng gật đầu, không ai nói thật.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li><li><button class="tab" role="tab" type="button" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" style="--a:#12805C;--at:#D5EFE4"><i>03</i><b>Né tránh cuộc trò chuyện khó khăn biến tranh luận thành tranh cãi.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li><li><button class="tab" role="tab" type="button" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" style="--a:#A86B00;--at:#F6E6C4"><i>04</i><b>Góp ý chung chung khiến người nghe trở nên phòng thủ.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li><li><button class="tab" role="tab" type="button" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1" style="--a:#C93A72;--at:#F8DCE7"><i>05</i><b>Nói xong rồi thôi, tuần sau lại như cũ.</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li></ul></div>
-<div class="stage in" style="--i:4"><div class="panel on lit" id="p0" role="tabpanel" aria-labelledby="t0" style="--a:#E8461A;--at:#FFE2D6"><div class="txt"><small>Sau 2 ngày</small><h3>Giữ bình tĩnh khi bị áp lực</h3><p>Bạn học cách <mark>nhận ra cảm xúc của chính mình</mark> ngay lúc bị dồn ép, <mark>dừng một nhịp</mark> và chọn cách đáp lại, thay vì phản ứng theo quán tính. Luyện trên <mark>tình huống họp thật</mark> của chính bạn.</p><p class="day"><b>Ngày 1</b> · Communicate with Emotional Intelligence</p></div><figure><img src="img/s4-ca-nhan.jpg" alt="Chị Ngân Trần cầm micro, mỉm cười nói với học viên" style="object-position:50% 30%" loading="lazy"></figure></div><div class="panel" id="p1" role="tabpanel" aria-labelledby="t1" style="--a:#2F57D9;--at:#DCE5FB"><div class="txt"><small>Sau 2 ngày</small><h3>Tạo đối thoại cởi mở</h3><p>Đặt <mark>câu hỏi mở</mark> và <mark>lắng nghe để thấu hiểu</mark>, giúp đội dám nói điều họ thật sự nghĩ, kể cả khi họ đang <mark>lo lắng về thay đổi</mark> sắp tới.</p><p class="day"><b>Ngày 1</b> · Communicate with Emotional Intelligence</p></div><figure><img src="img/s3-nang-cao.jpg" alt="Ba học viên đứng trò chuyện, lắng nghe nhau" style="object-position:50% 35%" loading="lazy"></figure></div><div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" style="--a:#12805C;--at:#D5EFE4"><div class="txt"><small>Sau 2 ngày</small><h3>Xử lý phản kháng và tranh cãi</h3><p>Đi qua <mark>bất đồng</mark> mà vẫn giữ được <mark>quan hệ và tiến độ</mark>: hiểu điều gì nằm sau sự phản kháng, dẫn dắt cuộc trò chuyện về <mark>mục tiêu chung</mark>.</p><p class="day"><b>Ngày 1</b> · Communicate with Emotional Intelligence</p></div><figure><img src="img/s2-workshop.jpg" alt="Một học viên cầm micro phát biểu giữa nhóm" style="object-position:40% 35%" loading="lazy"></figure></div><div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" style="--a:#A86B00;--at:#F6E6C4"><div class="txt"><small>Sau 2 ngày</small><h3>Góp ý để người khác tiến bộ</h3><p>Đưa góp ý <mark>cụ thể, đúng lúc</mark>, tập trung vào <mark>hành vi chứ không phải con người</mark>, để người nghe <mark>muốn làm theo</mark> thay vì phòng thủ.</p><p class="day"><b>Ngày 2</b> · Lead Through Feedback &amp; Accountability</p></div><figure><img src="img/s4-khai-van.jpg" alt="Chị Ngân Trần ngồi trò chuyện với học viên tại bàn" style="object-position:55% 40%" loading="lazy"></figure></div><div class="panel" id="p4" role="tabpanel" aria-labelledby="t4" style="--a:#C93A72;--at:#F8DCE7"><div class="txt"><small>Sau 2 ngày</small><h3>Biến góp ý thành cam kết</h3><p>Kết thúc mỗi cuộc trò chuyện bằng <mark>việc cần làm</mark>, <mark>người chịu trách nhiệm</mark> và <mark>thời hạn</mark>, để thay đổi không dừng ở lời nói.</p><p class="day"><b>Ngày 2</b> · Lead Through Feedback &amp; Accountability</p></div><figure><img src="img/s4-doanh-nghiep.jpg" alt="Lớp học đông người, chị Ngân Trần đứng trình bày phía trước" style="object-position:70% 55%" loading="lazy"></figure></div></div></div>
-</section>
-<script>
-(() => {
-  const sec = document.getElementById('l3').querySelector('.s3');
-  window.lwiReveal(sec, 'on-load');
-  const tabs = [...document.getElementById('l3').querySelectorAll('.tab')], panels = [...document.getElementById('l3').querySelectorAll('.panel')], stage = document.getElementById('l3').querySelector('.stage');
-  const mq = matchMedia('(max-width: 899px)');
-  const place = () => panels.forEach((p, i) => { if (mq.matches) { if (p.classList.contains('on')) tabs[i].after(p); else stage.append(p); } else stage.append(p); });
-  const light = p => { p.classList.remove('lit'); requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('lit'))); };
-  function pick(i, focus) {
-    tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === i); t.tabIndex = j === i ? 0 : -1; });
-    panels.forEach((p, j) => p.classList.toggle('on', j === i));
-    place(); light(panels[i]);
-    if (focus) tabs[i].focus();
-  }
-  tabs.forEach((t, i) => t.addEventListener('click', () => pick(i)));
-  document.getElementById('l3').querySelector('.list').addEventListener('keydown', e => {
-    const i = tabs.indexOf(document.activeElement); if (i < 0) return;
-    const d = ['ArrowDown', 'ArrowRight'].includes(e.key) ? 1 : ['ArrowUp', 'ArrowLeft'].includes(e.key) ? -1 : 0;
-    if (!d) return; e.preventDefault(); pick((i + d + tabs.length) % tabs.length, true);
-  });
-  mq.addEventListener('change', place); place();
-})();
-</script></div>
 <div id="l4" class="lwi-sec"><section class="s4" id="noi-dung" aria-labelledby="h-s4"><div class="wrap">
 <div class="top"><div><p class="eyebrow in">Nội dung đào tạo</p><h2 id="h-s4" class="in" style="--i:1">Hai ngày học, mười chủ đề, một cách học khác</h2></div>
-<div class="cta in" style="--i:2"><button type="button" class="icf" data-cert aria-haspopup="dialog"><img src="img/icf-cce.png" alt="" width="56" height="55"><span><strong>ICF công nhận · 13 giờ CCE</strong><em>Xem chứng nhận mẫu</em></span></button><a class="btn" href="#giu-cho">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+<div class="cta in" style="--i:2"><button type="button" class="icf" data-cert aria-haspopup="dialog"><img src="img/icf-cce.png" alt="" width="56" height="55"><span><strong>ICF công nhận · 13 giờ CCE</strong><em>Xem chứng nhận mẫu</em></span></button><a class="btn" href="#giu-cho">Đăng ký lớp 16–17/1 <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
 <div class="days">
  <div class="day in" style="--i:2"><header><small>Ngày 1 · Thứ Bảy 16/1</small><h3>Module 1 · Communicate with Emotional Intelligence</h3></header><ul class="acc"><li><button type="button" aria-expanded="false" aria-controls="d1-0" id="b1-0"><span class="n">01</span><span class="t">Regulate Your Response Under Pressure</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-0" role="region" aria-labelledby="b1-0"><div><p>Tìm hiểu những yếu tố kích hoạt cảm xúc và chi phối phản ứng. Học cách dừng lại để chọn cách phản hồi tốt hơn dưới áp lực.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d1-1" id="b1-1"><span class="n">02</span><span class="t">Understand the Neuroscience Behind Difficult Conversations</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-1" role="region" aria-labelledby="b1-1"><div><p>Cảm giác bị đe doạ ảnh hưởng đến sự chú ý, cách hiểu và hành vi; nhận ra lúc cuộc trò chuyện bắt đầu căng.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d1-2" id="b1-2"><span class="n">03</span><span class="t">Navigate Resistance &amp; Defensiveness</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-2" role="region" aria-labelledby="b1-2"><div><p>Đáp lại khi người khác phản đối, rút lui hay phòng thủ, mà cuộc trò chuyện vẫn mang tính xây dựng.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d1-3" id="b1-3"><span class="n">04</span><span class="t">Listen Beyond the Words</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-3" role="region" aria-labelledby="b1-3"><div><p>Nhận ra mối lo, cảm xúc và giả định sau lời nói, bằng câu hỏi có chủ đích và lắng nghe chủ động.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d1-4" id="b1-4"><span class="n">05</span><span class="t">Communicate with Empathy &amp; Clarity</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d1-4" role="region" aria-labelledby="b1-4"><div><p>Ghi nhận góc nhìn của người khác mà vẫn rõ ràng, giữ ranh giới và trách nhiệm.</p></div></div></li></ul></div>
  <div class="day in" style="--i:3"><header><small>Ngày 2 · Chủ Nhật 17/1</small><h3>Module 2 · Lead Through Feedback &amp; Accountability</h3></header><ul class="acc"><li><button type="button" aria-expanded="false" aria-controls="d2-0" id="b2-0"><span class="n">06</span><span class="t">Understand the Impact of Feedback &amp; Right Mindset</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-0" role="region" aria-labelledby="b2-0"><div><p>Cách góp ý ảnh hưởng đến tự tin, động lực và hiệu suất; vì sao có cuộc trò chuyện tạo học hỏi, có cuộc tạo phản kháng.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d2-1" id="b2-1"><span class="n">07</span><span class="t">Deliver Clear, Behaviour-Based Feedback</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-1" role="region" aria-labelledby="b2-1"><div><p>Chuyển từ nhận xét chung chung sang quan sát cụ thể về hành vi và tác động.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d2-2" id="b2-2"><span class="n">08</span><span class="t">Address Performance Gaps Directly</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-2" role="region" aria-labelledby="b2-2"><div><p>Nêu lỗi, hiệu suất thấp hay hành vi khó mà không né tránh, cũng không làm căng thêm.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d2-3" id="b2-3"><span class="n">09</span><span class="t">Navigate Difficult Feedback Conversations</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-3" role="region" aria-labelledby="b2-3"><div><p>Giữ rõ ràng và xây dựng khi người nghe bất đồng, phòng thủ hoặc khó chấp nhận.</p></div></div></li><li><button type="button" aria-expanded="false" aria-controls="d2-4" id="b2-4"><span class="n">10</span><span class="t">Turn Feedback Into Ownership</span><span class="ic" aria-hidden="true"></span></button><div class="body" id="d2-4" role="region" aria-labelledby="b2-4"><div><p>Dùng câu hỏi và cách coaching để người nghe hiểu tác động, tìm giải pháp và nhận trách nhiệm.</p></div></div></li></ul></div>
@@ -912,16 +912,16 @@ window.lwiSubmit = async (f, err, ok) => {
  <p class="lead in" style="--i:3">Chương trình do chị Ngân Trần, Nhà sáng lập &amp; CEO The New Leaders trực tiếp đào tạo. The New Leaders là tổ chức giáo dục chuyên về lãnh đạo bằng trí tuệ cảm xúc, chương trình xây trên khung lý thuyết của Harvard, Cornell và Oxford.</p>
  <div class="stats in" style="--i:4"><div><b>1.000+</b><span>lãnh đạo đã được đào tạo và khai vấn</span></div><div><b>20+</b><span>quốc gia</span></div><div><b>10+</b><span>năm lãnh đạo ở tập đoàn đa quốc gia, tổ chức phi lợi nhuận và startup</span></div><div><b>Top 4%</b><span>LinkedIn Influencer toàn cầu về Lãnh đạo và EQ</span></div></div>
  <ul class="creds in" style="--i:5"><li>LinkedIn Top Voice Việt Nam về Lãnh đạo và Trí tuệ cảm xúc</li><li>Giảng viên quốc tế và Executive Coach, chứng nhận chương trình Advanced Leadership &amp; Executive Coaching của Harvard</li><li>Diễn giả tại các hội nghị quốc tế như EdTech Asia, về tương lai của lãnh đạo và công nghệ</li><li>Học bổng Chính phủ Mỹ cho Thạc sĩ ngành Y tế; theo học Tiến sĩ Dược tại Đại học Minnesota</li></ul>
- <p class="links in" style="--i:6"><a class="btn" href="#giu-cho">Đăng ký tham gia ngay <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link" href="https://ngantran.asia" target="_blank" rel="noopener">ngantran.asia <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link" href="https://www.linkedin.com/in/ngan-tran-thenewleaders" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+ <p class="links in" style="--i:6"><a class="btn" href="#giu-cho">Đăng ký lớp 16–17/1 <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link" href="https://ngantran.asia" target="_blank" rel="noopener">ngantran.asia <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link" href="https://www.linkedin.com/in/ngan-tran-thenewleaders" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
 </div>
 </section>
 <script>
 (() => { const sec = document.getElementById('l5').querySelector('.s5'); window.lwiReveal(sec, 'on'); })();
 </script></div>
 <div id="l9" class="lwi-sec"><section class="s9" id="chi-phi" aria-labelledby="h-s9">
-<div class="top"><div><p class="eyebrow in">Chi phí đầu tư</p><h2 id="h-s9" class="in" style="--i:1">Chi phí đầu tư cho 2 ngày học</h2></div><p class="lead in" style="--i:2">Một mức học phí cho mọi học viên. Doanh nghiệp cử đội đi cùng nhau được giá theo nhóm.</p></div>
-<div class="cards"><article class="c in" style="--i:3"><figure><img src="img/lwi-price-1.jpg" alt="Học viên trao đổi trong một buổi học của The New Leaders" style="object-position:50% 40%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Cá nhân</h3><small>Standard fee</small></div></div><div><p class="amt"><b>10.000.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Áp dụng cho 1 lãnh đạo</p></div></article><article class="c in" style="--i:4"><figure><img src="img/lwi-price-3.jpg" alt="Ba học viên thảo luận cùng nhau" style="object-position:70% 35%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Nhóm 3 lãnh đạo</h3><small>Group of 3</small></div><span class="save">Tiết kiệm đến 5%</span></div><div><p class="amt"><b>9.500.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Cả nhóm 3 lãnh đạo: <b>28.500.000đ</b></p></div></article><article class="c best in" style="--i:5"><span class="flag">Giá tốt nhất</span><figure><img src="img/lwi-price-5.jpg" alt="Một nhóm quản lý thực hành trong lớp" style="object-position:50% 30%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Nhóm 5 lãnh đạo</h3><small>Group of 5</small></div><span class="save">Tiết kiệm đến 15%</span></div><div><p class="amt"><b>8.500.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Cả nhóm 5 lãnh đạo: <b>42.500.000đ</b></p></div></article></div>
-<div class="foot in" style="--i:6"><button type="button" class="cce" data-cert aria-haspopup="dialog"><img src="img/icf-cce.png" alt="" width="64" height="63"><span>Mỗi học viên nhận chứng nhận <b>13 giờ CCE</b> do ICF công nhận. <em>Xem chứng nhận mẫu</em></span></button><a class="btn" href="#dang-ky">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="top"><div><p class="eyebrow in">Chi phí đầu tư</p><h2 id="h-s9" class="in" style="--i:1">Chi phí đầu tư cho 2 ngày học</h2></div><p class="lead in" style="--i:2">Đi theo nhóm, giá tốt hơn.</p></div>
+<div class="cards"><article class="c in" style="--i:3"><figure><img src="img/lwi-price-1.jpg" alt="Học viên trao đổi trong một buổi học của The New Leaders" style="object-position:50% 40%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Cá nhân</h3><small>Standard fee</small></div><span class="save">Giảm 5.000.000đ</span></div><div><p class="was"><span class="vh">Giá gốc </span><s>15.000.000đ</s></p><p class="amt"><span class="vh">Còn </span><b>10.000.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Áp dụng cho 1 lãnh đạo</p></div></article><article class="c in" id="doanh-nghiep" style="--i:4"><figure><img src="img/lwi-price-3.jpg" alt="Ba học viên thảo luận cùng nhau" style="object-position:70% 35%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Nhóm 3 lãnh đạo</h3><small>Group of 3</small></div><span class="save">Giảm thêm 5%</span></div><div><p class="amt"><b>9.500.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Cả nhóm 3 lãnh đạo: <b>28.500.000đ</b></p></div></article><article class="c best in" style="--i:5"><span class="flag">Giá tốt nhất</span><figure><img src="img/lwi-price-5.jpg" alt="Một nhóm quản lý thực hành trong lớp" style="object-position:50% 30%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Nhóm 5 lãnh đạo</h3><small>Group of 5</small></div><span class="save">Giảm thêm 15%</span></div><div><p class="amt"><b>8.500.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Cả nhóm 5 lãnh đạo: <b>42.500.000đ</b></p></div></article></div>
+<div class="foot in" style="--i:6"><button type="button" class="cce" data-cert aria-haspopup="dialog"><img src="img/icf-cce.png" alt="" width="64" height="63"><span>Mỗi học viên nhận chứng nhận <b>13 giờ CCE</b> do ICF công nhận. <em>Xem chứng nhận mẫu</em></span></button><div class="duo"><a class="btn" href="#dang-ky" data-reg="ca_nhan">Đăng ký cho tôi <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn--o" href="#dang-ky" data-reg="nhom_3">Đăng ký cho nhóm <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
 
 <dialog class="certd" aria-labelledby="certd-h-p"><div class="certd__in"><div class="certd__hd"><div><img src="img/icf-cce.png" alt="" width="64" height="63"><div><small>Accredited by ICF</small><h3 id="certd-h-p">Chứng nhận ICF của lớp Leading with Impact</h3></div></div><button type="button" class="certd__x" aria-label="Đóng"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div><div class="certd__grid"><article class="certd__c"><header><b>ICF công nhận The New Leaders</b><span>Continuing Coach Education (CCE) · 13 giờ · hiệu lực đến 31/08/2027</span></header><a class="pv" href="cert/tnl-chung-nhan-mau.pdf" target="_blank" rel="noopener"><img src="cert/tnl-chung-nhan-mau.jpg" alt="Chứng nhận ICF Coaching Education công nhận The New Leaders là đơn vị đào tạo CCE, 13 giờ" loading="lazy"></a><a class="pdf" href="cert/tnl-chung-nhan-mau.pdf" target="_blank" rel="noopener">Mở bản PDF ↗</a></article><article class="certd__c"><header><b>Chứng nhận mẫu học viên nhận sau lớp</b><span>8 giờ Core Competencies · 5 giờ Resource Development</span></header><a class="pv" href="cert/icf-cce-mau.pdf" target="_blank" rel="noopener"><img src="cert/icf-cce-mau.jpg" alt="Chứng nhận hoàn thành mẫu, ghi tên học viên, tên lớp và số giờ CCE, có chữ ký chị Trần Thanh Ngân" loading="lazy"></a><a class="pdf" href="cert/icf-cce-mau.pdf" target="_blank" rel="noopener">Mở bản PDF ↗</a></article></div></div></dialog></section>
 <script>
@@ -946,18 +946,19 @@ window.lwiSubmit = async (f, err, ok) => {
    <p class="lab">Lớp offline 2 ngày · Được ICF công nhận</p>
    <div class="fields">
     <p class="t" id="h-f7">Giữ chỗ cho lớp 16–17/1</p>
-    <dl class="ticket"><div><dt>Ngày học</dt><dd>16–17/1/2027</dd></div><div><dt>Địa điểm</dt><dd>TSA Thảo Điền</dd></div><div><dt>Giảng viên</dt><dd>Ngân Trần</dd></div></dl>
+    <dl class="ticket"><div><dt>Ngày học</dt><dd>16–17/1/2027</dd></div><div><dt>Địa điểm</dt><dd>TSA Thảo Điền</dd></div><div><dt>Giảng viên</dt><dd>Ngân Trần</dd></div><div><dt>Học phí</dt><dd><span class="vh">Giá gốc </span><s>15.000.000đ</s> <span class="vh">Còn </span><b>10.000.000đ</b></dd></div></dl>
     <div class="two"><label class="f"><span>Họ và tên <em>*</em></span><input name="name" autocomplete="name" required></label><label class="f"><span>Số điện thoại <em>*</em></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label></div>
     <div class="two"><label class="f"><span>Email doanh nghiệp <em>*</em></span><input name="email" type="email" autocomplete="email" placeholder="ten@congty.com" required></label><label class="f"><span>Công ty <em>*</em></span><input name="company" autocomplete="organization" required></label></div>
-    <div class="two"><label class="f"><span>Chức danh <em>*</em></span><input name="title" autocomplete="organization-title" required></label><label class="f"><span>Bạn biết lớp qua đâu? <em>*</em></span><select name="source" required><option value="">Chọn một</option><option>LinkedIn</option><option>Facebook</option><option>Bạn bè, đồng nghiệp giới thiệu</option><option>Google</option><option>Sự kiện của The New Leaders</option><option>Khác</option></select></label></div>
+    <label class="f"><span>Bạn đăng ký cho ai? <em>*</em></span><select name="registration_type" required><option value="">Chọn một</option><option value="ca_nhan" data-size="1">Cá nhân</option><option value="nhom_3" data-size="3">Nhóm 3 Lãnh đạo</option><option value="nhom_5" data-size="5">Nhóm 5 Lãnh đạo</option></select></label>
+    <div class="two"><label class="f"><span>Chức danh <em>*</em></span><input name="title" autocomplete="organization-title" required></label><label class="f"><span>Bạn biết lớp qua đâu?</span><select name="source"><option value="">Chọn một</option><option>LinkedIn</option><option>Facebook</option><option>Bạn bè, đồng nghiệp giới thiệu</option><option>Google</option><option>Sự kiện của The New Leaders</option><option>Khác</option></select></label></div>
     <label class="consent"><input type="checkbox" name="consent" required><span>Tôi đồng ý chia sẻ thông tin và hình ảnh cá nhân tại sự kiện với The New Leaders. <em>*</em></span></label>
     <p class="err" id="err7" role="alert"></p>
-    <div class="end"><p class="note">Số chỗ có giới hạn, xác nhận theo thứ tự đăng ký. The New Leaders liên hệ xác nhận trong vòng 24 giờ.</p><button class="btn" type="submit">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+    <div class="end"><button class="btn" type="submit">Đăng ký ngay <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
    </div>
-   <div class="done" tabindex="-1"><p class="t">Đã nhận thông tin của bạn</p><p>The New Leaders sẽ liên hệ xác nhận chỗ trong vòng 24 giờ.</p></div>
+   <div class="done" tabindex="-1"><p class="t">Đã nhận thông tin của bạn</p><p>The New Leaders sẽ gọi bạn trong 24 giờ.</p><p class="cal"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Leading%20with%20Impact%20%C2%B7%20The%20New%20Leaders&amp;dates=20270116/20270118&amp;location=T%C3%B2a%20nh%C3%A0%20TSA%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20TP.HCM" target="_blank" rel="noopener">Thêm lớp 16–17/1 vào Google Calendar ↗</a></p></div>
   </form>
  </div>
- <div class="acc in" style="--i:2"><details open><summary><span class="n">01</span><span>Lớp này có phù hợp với tôi không?</span><i aria-hidden="true"></i></summary><p>Lớp dành cho quản lý và lãnh đạo đang dẫn dắt đội ngũ qua thay đổi: CEO, Founder, C-level, HR Director, L&amp;D Manager và Senior Manager.</p></details><details><summary><span class="n">02</span><span>Học phí bao nhiêu, đã gồm những gì?</span><i aria-hidden="true"></i></summary><p>Học phí 10.000.000đ / lãnh đạo. Đi theo nhóm: 9.500.000đ / lãnh đạo cho nhóm 3 lãnh đạo, 8.500.000đ / lãnh đạo cho nhóm 5 lãnh đạo.</p></details><details><summary><span class="n">03</span><span>Lớp học lúc mấy giờ, ở đâu?</span><i aria-hidden="true"></i></summary><p>Thứ Bảy 16/1 và Chủ Nhật 17/1/2027, tại Tòa nhà TSA Thảo Điền, Quốc Hương, TP.HCM.</p></details><details><summary><span class="n">04</span><span>“Được ICF công nhận” nghĩa là gì?</span><i aria-hidden="true"></i></summary><p>The New Leaders được International Coaching Federation (ICF) công nhận là đơn vị đào tạo Continuing Coach Education (CCE). Lớp được tính 13 giờ CCE: 8 giờ Core Competencies và 5 giờ Resource Development. Học viên hoàn thành lớp nhận chứng nhận CCE ghi rõ số giờ.</p></details><details><summary><span class="n">05</span><span>Công ty có xuất hóa đơn, đăng ký theo nhóm được không?</span><i aria-hidden="true"></i></summary><p>Đăng ký theo nhóm được: nhóm 3 lãnh đạo tiết kiệm đến 5%, nhóm 5 lãnh đạo tiết kiệm đến 15%. The New Leaders hỗ trợ xuất hoá đơn theo doanh nghiệp.</p></details><details><summary><span class="n">06</span><span>Lớp dạy bằng tiếng Việt hay tiếng Anh?</span><i aria-hidden="true"></i></summary><p>Toàn bộ chương trình được giảng dạy bằng tiếng Việt. Tuy nhiên, một số nội dung sẽ chứa thuật ngữ tiếng Anh. Giảng viên đứng lớp sẽ đảm bảo truyền tải chính xác và dễ hiểu nhất toàn bộ nội dung đến người tham dự.</p></details><details><summary><span class="n">07</span><span>Doanh nghiệp muốn tổ chức lớp riêng cho đội?</span><i aria-hidden="true"></i></summary><p>Được. The New Leaders thiết kế chương trình Đào tạo Doanh nghiệp riêng theo bài toán của từng đội quản lý.</p></details></div>
+ <div class="acc in" style="--i:2"><details open><summary><span class="n">01</span><span>Lớp này có phù hợp với tôi không?</span><i aria-hidden="true"></i></summary><p>Lớp dành cho quản lý và lãnh đạo đang dẫn dắt đội ngũ qua thay đổi: CEO, Founder, C-level, HR Director, L&amp;D Manager và Senior Manager.</p></details><details><summary><span class="n">02</span><span>Học phí bao nhiêu, đã gồm những gì?</span><i aria-hidden="true"></i></summary><p>Học phí 10.000.000đ / lãnh đạo. Đi theo nhóm: 9.500.000đ / lãnh đạo cho nhóm 3 lãnh đạo, 8.500.000đ / lãnh đạo cho nhóm 5 lãnh đạo.</p></details><details><summary><span class="n">03</span><span>Lớp học lúc mấy giờ, ở đâu?</span><i aria-hidden="true"></i></summary><p>Thứ Bảy 16/1 và Chủ Nhật 17/1/2027, tại Tòa nhà TSA Thảo Điền, Quốc Hương, TP.HCM.</p></details><details><summary><span class="n">04</span><span>“Được ICF công nhận” nghĩa là gì?</span><i aria-hidden="true"></i></summary><p>The New Leaders được International Coaching Federation (ICF) công nhận là đơn vị đào tạo Continuing Coach Education (CCE). Lớp được tính 13 giờ CCE: 8 giờ Core Competencies và 5 giờ Resource Development. Học viên hoàn thành lớp nhận chứng nhận CCE ghi rõ số giờ.</p></details><details><summary><span class="n">05</span><span>Công ty có xuất hóa đơn, đăng ký theo nhóm được không?</span><i aria-hidden="true"></i></summary><p>Đăng ký theo nhóm được: nhóm 3 lãnh đạo tiết kiệm 5%, nhóm 5 lãnh đạo tiết kiệm 15% so với giá cá nhân. The New Leaders hỗ trợ xuất hoá đơn theo doanh nghiệp.</p></details><details><summary><span class="n">06</span><span>Lớp dạy bằng tiếng Việt hay tiếng Anh?</span><i aria-hidden="true"></i></summary><p>Toàn bộ chương trình được giảng dạy bằng tiếng Việt. Tuy nhiên, một số nội dung sẽ chứa thuật ngữ tiếng Anh. Giảng viên đứng lớp sẽ đảm bảo truyền tải chính xác và dễ hiểu nhất toàn bộ nội dung đến người tham dự.</p></details><details><summary><span class="n">07</span><span>Doanh nghiệp muốn tổ chức lớp riêng cho đội?</span><i aria-hidden="true"></i></summary><p>Được. The New Leaders thiết kế chương trình Đào tạo Doanh nghiệp riêng theo bài toán của từng đội quản lý.</p></details></div>
 </div></section>
 <script>
 (() => {
@@ -966,23 +967,14 @@ window.lwiSubmit = async (f, err, ok) => {
   // one answer open at a time
   const ds = [...sec.querySelectorAll('.acc details')];
   ds.forEach(d => d.addEventListener('toggle', () => { if (d.open) ds.forEach(o => { if (o !== d) o.open = false; }); }));
-  const f = document.getElementById('dang-ky'), err = document.getElementById('err7');
-  f.addEventListener('submit', e => {
-    e.preventDefault();
-    let bad = null;
-    const FREE = /@(gmail|googlemail|yahoo|ymail|rocketmail|hotmail|outlook|live|msn|icloud|me|mac|aol|proton|protonmail|pm|zoho|gmx|yandex|mail|qq|163|126)\.[a-z.]+$/i;
-    let freeMail = false;
-    for (const i of f.querySelectorAll('input[required], select[required]')) { let ok = i.type === 'checkbox' ? i.checked : (i.value.trim() && i.checkValidity()); if (ok && i.type === 'email' && FREE.test(i.value.trim())) { ok = false; if (!bad) freeMail = true; } i.setAttribute('aria-invalid', String(!ok)); if (!ok && !bad) bad = i; }
-    if (bad) { err.textContent = bad.type === 'checkbox' ? 'Vui lòng đánh dấu đồng ý chia sẻ thông tin và hình ảnh để giữ chỗ.' : freeMail ? 'Vui lòng dùng email doanh nghiệp. Lớp không nhận email cá nhân như Gmail, Yahoo, Outlook.' : 'Vui lòng điền đủ các ô có dấu *.'; bad.focus(); return; }
-    err.textContent = ''; const ok = () => { f.classList.add('sent'); f.querySelector('.done').focus(); }; window.lwiSubmit ? window.lwiSubmit(f, err, ok) : ok();
-  });
+  window.lwiForm(document.getElementById('dang-ky'), document.getElementById('err7'));
 })();
 </script></div>
 <div id="l8" class="lwi-sec"><footer class="ft" id="footer">
 <div class="card"><img src="img/s10-cong-dong.jpg" alt="Các thành viên chụp ảnh chung tại một sự kiện cộng đồng của The New Leaders cùng AmCham Việt Nam" loading="lazy">
  <div class="in"><p class="tag"><span class="nw">Kết nối. Truyền cảm hứng.</span><br><span class="nw">Dẫn dắt. <em>Tiên phong.</em></span></p>
  <div class="cta"><p>Lớp Leading with Impact 16–17/1 tại TP.HCM. Số chỗ có giới hạn, xác nhận theo thứ tự đăng ký.</p>
- <div class="btns"><a class="b b--p" href="#dang-ky">Đăng ký giữ chỗ <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="b b--g" href="https://thenewleaders.asia/vi/eq-quiz/">Làm Free EQ Quiz</a></div></div></div></div>
+ <div class="btns"><a class="b b--p" href="#dang-ky">Đăng ký lớp 16–17/1 <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="b b--g" href="https://thenewleaders.asia/vi/eq-quiz/">Làm Free EQ Quiz</a></div></div></div></div>
 <div class="cols">
  <div class="brand"><img src="img/tnl-white.svg" alt="The New Leaders" width="92" height="44">
   <p><a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a></p>
@@ -992,4 +984,24 @@ window.lwiSubmit = async (f, err, ok) => {
 <div class="bot"><span>© 2026 The New Leaders</span><span>Ngôn ngữ: <b>VI</b> · <a href="https://thenewleaders.asia/en/">EN</a></span></div>
 </footer></div>
 </main>
+<div class="mbar" id="mbar" hidden><p><b><span class="vh">Giá gốc </span><s>15.000.000đ</s> <span class="vh">Còn </span>10.000.000đ</b><span>16–17/1 · TSA Thảo Điền</span></p><a href="#giu-cho">Đăng ký</a></div>
+<script>
+(() => {
+  // nút ở phần học phí: chọn sẵn hình thức đăng ký
+  document.querySelectorAll('[data-reg]').forEach(a => a.addEventListener('click', () => {
+    const r = document.querySelector('#dang-ky [name=registration_type]');
+    r.value = a.dataset.reg; r.dispatchEvent(new Event('change', { bubbles: true }));
+  }));
+  document.querySelectorAll('a[href="#giu-cho"], a[href="#dang-ky"]').forEach(a => a.addEventListener('click', () => window.lwiTrack('cta_click', { cta_text: a.firstChild.textContent.trim(), cta_section: (a.closest('section, footer, .mbar') || {}).id || '' })));
+  // thanh đăng ký trên điện thoại: ẩn khi nút đầu trang, form hoặc cuối trang đang hiện
+  const bar = document.getElementById('mbar'), link = bar.querySelector('a'), top = document.getElementById('giu-cho');
+  if (!('IntersectionObserver' in window)) return;
+  const seen = new Set(), io = new IntersectionObserver(es => {
+    es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target));
+    bar.hidden = seen.size > 0;
+    link.setAttribute('href', top.getBoundingClientRect().bottom < 0 ? '#dang-ky' : '#giu-cho');
+  });
+  [document.querySelector('#l1 .btns'), top, document.getElementById('dang-ky'), document.getElementById('footer')].forEach(x => io.observe(x));
+})();
+</script>
 </body></html>

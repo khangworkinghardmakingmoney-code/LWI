@@ -15,18 +15,22 @@
 
 const SHEET_NAME = 'Đăng ký';
 
+// Cột mới luôn nằm bên phải các cột cũ để dữ liệu cũ không bị lệch. Tên cột phải giữ nguyên,
+// vì tab "Form gốc" của sheet HQ tìm dữ liệu theo tên này.
+const EXTRA_FIELDS = [
+  'registration_type', 'group_size',
+  'first_time', 'first_utm_source', 'first_utm_medium', 'first_utm_campaign', 'first_utm_content',
+  'last_time', 'last_utm_source', 'last_utm_medium', 'last_utm_campaign', 'last_utm_content',
+  'ref',
+];
+
 const HEADERS = [
   'Thời gian', 'Form', 'Họ và tên', 'Số điện thoại', 'Email doanh nghiệp',
   'Chức danh', 'Công ty', 'Biết lớp qua đâu', 'Đồng ý chia sẻ thông tin & hình ảnh',
-];
+].concat(EXTRA_FIELDS);
 
-// Giữ giống danh sách chặn trong index.html
-const FREE_EMAIL_DOMAINS = [
-  'gmail.com', 'googlemail.com', 'yahoo.com', 'yahoo.com.vn', 'ymail.com', 'rocketmail.com',
-  'outlook.com', 'outlook.com.vn', 'hotmail.com', 'live.com', 'msn.com', 'icloud.com', 'me.com', 'mac.com',
-  'aol.com', 'proton.me', 'protonmail.com', 'pm.me', 'zoho.com', 'mail.com', 'gmx.com', 'yandex.com',
-  'qq.com', '163.com', '126.com',
-];
+// Giữ giống LWI_FREE trong index.html
+const FREE_EMAIL = /@((gmail|googlemail|ymail|rocketmail|hotmail|msn|icloud|aol|protonmail)\.[a-z.]+|(yahoo|outlook|live)\.([a-z]{2,3}|com?\.[a-z]{2})|(me|mac|zoho|mail|qq|163|126)\.com|(proton|pm)\.me|gmx\.(com|net|de)|yandex\.(com|ru))$/i;
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
@@ -36,14 +40,14 @@ function doPost(e) {
     // Ô bẫy: người thật không thấy nên để trống, bot thì hay điền vào
     if (p.website) return json_({ ok: true });
 
-    // Bắt buộc ở cả 2 form
-    const required = ['name', 'phone', 'email', 'title', 'company', 'source', 'consent'];
+    // Bắt buộc ở cả 2 form. Không bắt buộc registration_type, để người đang mở trang bản cũ vẫn gửi được
+    const required = ['name', 'phone', 'email', 'title', 'company', 'consent'];
     const missing = required.filter(function (k) { return !String(p[k] || '').trim(); });
     if (missing.length) return json_({ ok: false, error: 'missing_fields', fields: missing });
 
     const email = String(p.email).trim().toLowerCase();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json_({ ok: false, error: 'invalid_email' });
-    if (FREE_EMAIL_DOMAINS.indexOf(email.split('@')[1]) !== -1) return json_({ ok: false, error: 'free_email' });
+    if (FREE_EMAIL.test(email)) return json_({ ok: false, error: 'free_email' });
 
     getSheet_().appendRow([
       new Date(),
@@ -56,7 +60,7 @@ function doPost(e) {
       cell_(p.company, 150),
       cell_(p.source, 100),
       'Có',
-    ]);
+    ].concat(EXTRA_FIELDS.map(function (k) { return cell_(p[k], 150); })));
     return json_({ ok: true });
   } catch (err) {
     console.error(err); // xem ở mục Executions, không trả chi tiết lỗi ra ngoài

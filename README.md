@@ -11,6 +11,8 @@ HTML tĩnh, chạy bằng GitHub Pages: https://khangworkinghardmakingmoney-code
 
 `index.html` được tạo từ bản thiết kế (Demo tổng LWI) bằng `build_lwi_demo.py`. Muốn sửa chữ thì sửa ở bản thiết kế rồi build lại, đừng sửa tay trong `index.html`, vì lần build sau sẽ ghi đè.
 
+> Ngày 29/12/2026, `index.html` được sửa trực tiếp (form, nguồn đăng ký, học phí, CTA) vì không tìm thấy bản thiết kế và `build_lwi_demo.py` trên máy. Nếu build lại từ bản thiết kế cũ, các thay đổi này sẽ mất.
+
 ## Form → Google Sheet
 
 Trang có 2 form: **Giữ chỗ (đầu trang)** và **Đăng ký (cuối trang)**. Cả 2 gửi về cùng một Sheet, cột "Form" ghi người đăng ký đến từ form nào.
@@ -23,6 +25,10 @@ Trang có 2 form: **Giữ chỗ (đầu trang)** và **Đăng ký (cuối trang)
 Sửa script sau này: Deploy → Manage deployments → Edit → Version: **New version**. URL giữ nguyên.
 
 Khi chưa có `endpoint.txt`, form báo "Form chưa được kết nối" thay vì âm thầm mất dữ liệu.
+
+Mỗi đăng ký còn lưu hình thức đăng ký, số người và nguồn (UTM đầu tiên, UTM gần nhất, `ref`) vào các cột bên phải. Phải deploy bản mới của `lwi-register.gs` thì các cột này mới được ghi.
+
+Đo lường: dán mã GTM vào `LWI_GTM_ID` trong `index.html`. Trang gửi các sự kiện `cta_click`, `form_start` và `generate_lead` vào `dataLayer`, không kèm thông tin cá nhân.
 
 Script kiểm tra lại mọi thứ ở phía server:
 - Đủ các trường bắt buộc và có tick đồng ý.
