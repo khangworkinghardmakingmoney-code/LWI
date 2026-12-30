@@ -680,6 +680,21 @@ html{scroll-behavior:smooth}html,body{margin:0}body{background:#fff}
 #l9 .duo{display:flex;flex-wrap:wrap;gap:12px}
 #l9 .btn--o{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}
 #l9 .btn--o:hover{background:var(--ink);color:#fff}
+/* countdown to the end of the 10.000.000đ fee (0h 7/1/2027, Vietnam time) */
+.cd{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.cd p{margin:0;font-size:16px;line-height:1.35}
+.cd p b{font-weight:600;white-space:nowrap}
+.cd__t{display:flex;gap:6px;visibility:hidden}
+.cd__t.go{visibility:visible}
+.cd__t span{display:grid;justify-items:center;width:52px;padding:6px 2px;font-size:13px;line-height:1.3}
+.cd__t b{font:600 21px/1.2 "Be Vietnam Pro",sans-serif;font-variant-numeric:tabular-nums}
+#l1 .cd{margin:18px 0 0;color:#cfc8c3}
+#l1 .cd p b{display:block;font-size:18px;color:#fff}
+#l1 .cd__t span{background:#fff;color:#141110}
+#l1 .cd+.btns{margin-top:22px}
+#l9 .cd{justify-content:space-between;margin:0 0 20px;padding:14px 0;border-top:1px solid #e6e0db;border-bottom:1px solid #e6e0db}
+#l9 .cd__t span{background:#141110;color:#fff}
+@media (max-width:639px){.cd__t{flex:1 0 100%}.cd__t span{flex:1;width:auto}}
 .mbar{display:none}
 @media (max-width:639px){#l2 .two{grid-template-columns:1fr;gap:0}
 #l9 .duo{width:100%}
@@ -811,6 +826,7 @@ window.lwiForm = (f, err) => {
   <p class="sub in" style="--i:2">Hai ngày luyện giữ bình tĩnh, lắng nghe và góp ý</p>
   <p class="lead in" style="--i:3">Dành cho quản lý và lãnh đạo dẫn dắt đội ngũ qua chuyển đổi AI.</p>
   <p class="price in" style="--i:4"><span class="vh">Giá gốc </span><s>15.000.000đ</s> <span class="vh">Còn </span><b>10.000.000đ</b> <span class="off">Giảm 5.000.000đ</span></p>
+  <div class="cd in" data-cd style="--i:4"><p>Học phí ưu đãi khi đăng ký <b>trước ngày 7/1/2027</b></p><div class="cd__t" role="timer" aria-label="Thời gian còn lại để nhận học phí ưu đãi"><span><b>00</b>ngày</span><span><b>00</b>giờ</span><span><b>00</b>phút</span><span><b>00</b>giây</span></div></div>
   <div class="btns in" style="--i:4"><a class="btn" href="#giu-cho">Đăng ký lớp 16–17/1 <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link" href="#noi-dung">Xem nội dung 2 ngày <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
   <p class="proof in" style="--i:5"><span><b>4,9/5</b> điểm trung bình các kỳ đào tạo</span><span><b>2.000+</b> quản lý đã học cùng The New Leaders</span></p>
  </div>
@@ -920,6 +936,7 @@ window.lwiForm = (f, err) => {
 </script></div>
 <div id="l9" class="lwi-sec"><section class="s9" id="chi-phi" aria-labelledby="h-s9">
 <div class="top"><div><p class="eyebrow in">Chi phí đầu tư</p><h2 id="h-s9" class="in" style="--i:1">Chi phí đầu tư cho 2 ngày học</h2></div><p class="lead in" style="--i:2">Đi theo nhóm, giá tốt hơn.</p></div>
+<div class="cd in" data-cd style="--i:2"><p>Học phí cá nhân 10.000.000đ khi đăng ký trước ngày <b>7/1/2027</b></p><div class="cd__t" role="timer" aria-label="Thời gian còn lại để nhận học phí ưu đãi"><span><b>00</b>ngày</span><span><b>00</b>giờ</span><span><b>00</b>phút</span><span><b>00</b>giây</span></div></div>
 <div class="cards"><article class="c in" style="--i:3"><figure><img src="img/lwi-price-1.jpg" alt="Học viên trao đổi trong một buổi học của The New Leaders" style="object-position:50% 40%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Cá nhân</h3><small>Standard fee</small></div><span class="save">Giảm 5.000.000đ</span></div><div><p class="was"><span class="vh">Giá gốc </span><s>15.000.000đ</s></p><p class="amt"><span class="vh">Còn </span><b>10.000.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Áp dụng cho 1 lãnh đạo</p></div></article><article class="c in" id="doanh-nghiep" style="--i:4"><figure><img src="img/lwi-price-3.jpg" alt="Ba học viên thảo luận cùng nhau" style="object-position:70% 35%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Nhóm 3 lãnh đạo</h3><small>Group of 3</small></div><span class="save">Giảm thêm 5%</span></div><div><p class="amt"><b>9.500.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Cả nhóm 3 lãnh đạo: <b>28.500.000đ</b></p></div></article><article class="c best in" style="--i:5"><span class="flag">Giá tốt nhất</span><figure><img src="img/lwi-price-5.jpg" alt="Một nhóm quản lý thực hành trong lớp" style="object-position:50% 30%" loading="lazy"></figure><div class="body"><div class="hd"><div><h3>Nhóm 5 lãnh đạo</h3><small>Group of 5</small></div><span class="save">Giảm thêm 15%</span></div><div><p class="amt"><b>8.500.000</b><span class="u">đ</span></p><p class="per">/ lãnh đạo</p></div><p class="tot">Cả nhóm 5 lãnh đạo: <b>42.500.000đ</b></p></div></article></div>
 <div class="foot in" style="--i:6"><button type="button" class="cce" data-cert aria-haspopup="dialog"><img src="img/icf-cce.png" alt="" width="64" height="63"><span>Mỗi học viên nhận chứng nhận <b>13 giờ CCE</b> do ICF công nhận. <em>Xem chứng nhận mẫu</em></span></button><div class="duo"><a class="btn" href="#dang-ky" data-reg="ca_nhan">Đăng ký cho tôi <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn--o" href="#dang-ky" data-reg="nhom_3">Đăng ký cho nhóm <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
 
@@ -958,7 +975,7 @@ window.lwiForm = (f, err) => {
    <div class="done" tabindex="-1"><p class="t">Đã nhận thông tin của bạn</p><p>The New Leaders sẽ gọi bạn trong 24 giờ.</p><p class="cal"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Leading%20with%20Impact%20%C2%B7%20The%20New%20Leaders&amp;dates=20270116/20270118&amp;location=T%C3%B2a%20nh%C3%A0%20TSA%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20TP.HCM" target="_blank" rel="noopener">Thêm lớp 16–17/1 vào Google Calendar ↗</a></p></div>
   </form>
  </div>
- <div class="acc in" style="--i:2"><details open><summary><span class="n">01</span><span>Lớp này có phù hợp với tôi không?</span><i aria-hidden="true"></i></summary><p>Lớp dành cho quản lý và lãnh đạo đang dẫn dắt đội ngũ qua thay đổi: CEO, Founder, C-level, HR Director, L&amp;D Manager và Senior Manager.</p></details><details><summary><span class="n">02</span><span>Học phí bao nhiêu, đã gồm những gì?</span><i aria-hidden="true"></i></summary><p>Học phí 10.000.000đ / lãnh đạo. Đi theo nhóm: 9.500.000đ / lãnh đạo cho nhóm 3 lãnh đạo, 8.500.000đ / lãnh đạo cho nhóm 5 lãnh đạo.</p></details><details><summary><span class="n">03</span><span>Lớp học lúc mấy giờ, ở đâu?</span><i aria-hidden="true"></i></summary><p>Thứ Bảy 16/1 và Chủ Nhật 17/1/2027, tại Tòa nhà TSA Thảo Điền, Quốc Hương, TP.HCM.</p></details><details><summary><span class="n">04</span><span>“Được ICF công nhận” nghĩa là gì?</span><i aria-hidden="true"></i></summary><p>The New Leaders được International Coaching Federation (ICF) công nhận là đơn vị đào tạo Continuing Coach Education (CCE). Lớp được tính 13 giờ CCE: 8 giờ Core Competencies và 5 giờ Resource Development. Học viên hoàn thành lớp nhận chứng nhận CCE ghi rõ số giờ.</p></details><details><summary><span class="n">05</span><span>Công ty có xuất hóa đơn, đăng ký theo nhóm được không?</span><i aria-hidden="true"></i></summary><p>Đăng ký theo nhóm được: nhóm 3 lãnh đạo tiết kiệm 5%, nhóm 5 lãnh đạo tiết kiệm 15% so với giá cá nhân. The New Leaders hỗ trợ xuất hoá đơn theo doanh nghiệp.</p></details><details><summary><span class="n">06</span><span>Lớp dạy bằng tiếng Việt hay tiếng Anh?</span><i aria-hidden="true"></i></summary><p>Toàn bộ chương trình được giảng dạy bằng tiếng Việt. Tuy nhiên, một số nội dung sẽ chứa thuật ngữ tiếng Anh. Giảng viên đứng lớp sẽ đảm bảo truyền tải chính xác và dễ hiểu nhất toàn bộ nội dung đến người tham dự.</p></details><details><summary><span class="n">07</span><span>Doanh nghiệp muốn tổ chức lớp riêng cho đội?</span><i aria-hidden="true"></i></summary><p>Được. The New Leaders thiết kế chương trình Đào tạo Doanh nghiệp riêng theo bài toán của từng đội quản lý.</p></details></div>
+ <div class="acc in" style="--i:2"><details open><summary><span class="n">01</span><span>Lớp này có phù hợp với tôi không?</span><i aria-hidden="true"></i></summary><p>Lớp dành cho quản lý và lãnh đạo đang dẫn dắt đội ngũ qua thay đổi: CEO, Founder, C-level, HR Director, L&amp;D Manager và Senior Manager.</p></details><details><summary><span class="n">02</span><span>Học phí bao nhiêu, đã gồm những gì?</span><i aria-hidden="true"></i></summary><p>Học phí 10.000.000đ / lãnh đạo khi đăng ký trước ngày 7/1/2027, sau đó là 15.000.000đ / lãnh đạo. Đi theo nhóm: 9.500.000đ / lãnh đạo cho nhóm 3 lãnh đạo, 8.500.000đ / lãnh đạo cho nhóm 5 lãnh đạo.</p></details><details><summary><span class="n">03</span><span>Lớp học lúc mấy giờ, ở đâu?</span><i aria-hidden="true"></i></summary><p>Thứ Bảy 16/1 và Chủ Nhật 17/1/2027, tại Tòa nhà TSA Thảo Điền, Quốc Hương, TP.HCM.</p></details><details><summary><span class="n">04</span><span>“Được ICF công nhận” nghĩa là gì?</span><i aria-hidden="true"></i></summary><p>The New Leaders được International Coaching Federation (ICF) công nhận là đơn vị đào tạo Continuing Coach Education (CCE). Lớp được tính 13 giờ CCE: 8 giờ Core Competencies và 5 giờ Resource Development. Học viên hoàn thành lớp nhận chứng nhận CCE ghi rõ số giờ.</p></details><details><summary><span class="n">05</span><span>Công ty có xuất hóa đơn, đăng ký theo nhóm được không?</span><i aria-hidden="true"></i></summary><p>Đăng ký theo nhóm được: nhóm 3 lãnh đạo tiết kiệm 5%, nhóm 5 lãnh đạo tiết kiệm 15% so với giá cá nhân. The New Leaders hỗ trợ xuất hoá đơn theo doanh nghiệp.</p></details><details><summary><span class="n">06</span><span>Lớp dạy bằng tiếng Việt hay tiếng Anh?</span><i aria-hidden="true"></i></summary><p>Toàn bộ chương trình được giảng dạy bằng tiếng Việt. Tuy nhiên, một số nội dung sẽ chứa thuật ngữ tiếng Anh. Giảng viên đứng lớp sẽ đảm bảo truyền tải chính xác và dễ hiểu nhất toàn bộ nội dung đến người tham dự.</p></details><details><summary><span class="n">07</span><span>Doanh nghiệp muốn tổ chức lớp riêng cho đội?</span><i aria-hidden="true"></i></summary><p>Được. The New Leaders thiết kế chương trình Đào tạo Doanh nghiệp riêng theo bài toán của từng đội quản lý.</p></details></div>
 </div></section>
 <script>
 (() => {
@@ -1002,6 +1019,27 @@ window.lwiForm = (f, err) => {
     link.setAttribute('href', top.getBoundingClientRect().bottom < 0 ? '#dang-ky' : '#giu-cho');
   });
   [document.querySelector('#l1 .btns'), top, document.getElementById('dang-ky'), document.getElementById('footer')].forEach(x => io.observe(x));
+})();
+</script>
+<script>
+// Học phí ưu đãi hết lúc 0h ngày 7/1/2027 (giờ Việt Nam): đồng hồ tự ẩn, giá cá nhân về 15.000.000đ ở mọi chỗ. Giá nhóm giữ nguyên.
+(() => {
+  const END = Date.parse('2027-01-07T00:00:00+07:00'), $$ = s => [...document.querySelectorAll(s)];
+  const clocks = $$('.cd__t').map(c => [c, c.querySelectorAll('b')]);
+  let timer;
+  const expire = () => {
+    clearInterval(timer);
+    $$('[data-cd], #l1 .price .off, #l9 .was, #l9 .save').forEach(x => x.remove());
+    $$('#l1 .price, #l2 .ticket dd, #l7 .ticket dd, .mbar p > b').forEach(x => { if (x.querySelector('s')) x.innerHTML = x.matches('.mbar b') ? '15.000.000đ' : '<b>15.000.000đ</b>'; });
+    const c = document.querySelector('#l9 .c .amt'); if (c) c.innerHTML = '<b>15.000.000</b><span class="u">đ</span>';
+  };
+  const tick = () => {
+    const s = Math.floor((END - Date.now()) / 1000);
+    if (s <= 0) return expire();
+    const v = [s / 86400, s / 3600 % 24, s / 60 % 60, s % 60].map(n => String(Math.floor(n)).padStart(2, '0'));
+    clocks.forEach(([c, b]) => { v.forEach((x, i) => { b[i].textContent = x; }); c.classList.add('go'); });
+  };
+  timer = setInterval(tick, 1000); tick();
 })();
 </script>
 </body></html>
